@@ -114,16 +114,16 @@ export const ContactSection: React.FC = () => {
     };
 
     try {
-      const res = await fetch(`https://formsubmit.co/ajax/${person.email}`, {
+      const res = await fetch('https://api.web3forms.com/submit', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
           Accept: 'application/json',
         },
         body: JSON.stringify({
-          _subject: `New Portfolio Inquiry: ${payload.service} — ${payload.name}`,
-          _template: 'table',
-          _captcha: 'false',
+          access_key: '322c351d-168c-41a8-89c7-ca5095da4270',
+          subject: `New Portfolio Inquiry: ${payload.service} — ${payload.name}`,
+          from_name: 'Devansh Joshi Portfolio',
           service: payload.service,
           name: payload.name,
           email: payload.email,
@@ -133,7 +133,7 @@ export const ContactSection: React.FC = () => {
 
       const data = await res.json().catch(() => ({}));
       const isOk =
-        res.ok && (data?.success === true || data?.success === 'true' || data?.success === undefined);
+        res.ok && (data?.success === true || data?.success === 'true');
 
       if (!isOk) {
         throw new Error(
@@ -146,12 +146,9 @@ export const ContactSection: React.FC = () => {
       setLastSubmission(payload);
       setSubmitted(true);
       setFormData({ name: '', email: '', message: '' });
-    } catch (err) {
-      const msg = err instanceof Error ? err.message : '';
+    } catch {
       setSubmitError(
-        msg && msg.toLowerCase().includes('activation')
-          ? `One-time setup: Please check ${person.email} and click "Activate Form" in the FormSubmit email, then try again (or send via WhatsApp below).`
-          : 'Email delivery could not be reached right now — you can send your brief directly on WhatsApp below.'
+        'Email delivery could not be reached right now — you can send your brief directly on WhatsApp below.'
       );
     } finally {
       setSending(false);
