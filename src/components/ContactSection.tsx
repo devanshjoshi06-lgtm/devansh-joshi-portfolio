@@ -131,16 +131,27 @@ export const ContactSection: React.FC = () => {
         }),
       });
 
-      if (!res.ok) {
-        throw new Error('Could not deliver via email right now.');
+      const data = await res.json().catch(() => ({}));
+      const isOk =
+        res.ok && (data?.success === true || data?.success === 'true' || data?.success === undefined);
+
+      if (!isOk) {
+        throw new Error(
+          typeof data?.message === 'string' && data.message
+            ? data.message
+            : 'Could not deliver via email right now.'
+        );
       }
 
       setLastSubmission(payload);
       setSubmitted(true);
       setFormData({ name: '', email: '', message: '' });
-    } catch {
+    } catch (err) {
+      const msg = err instanceof Error ? err.message : '';
       setSubmitError(
-        'Email delivery could not be reached right now — you can send your brief directly on WhatsApp below.'
+        msg && msg.toLowerCase().includes('activation')
+          ? `One-time setup: Please check ${person.email} and click "Activate Form" in the FormSubmit email, then try again (or send via WhatsApp below).`
+          : 'Email delivery could not be reached right now — you can send your brief directly on WhatsApp below.'
       );
     } finally {
       setSending(false);
