@@ -37,7 +37,7 @@ export const ContactSection: React.FC = () => {
   const [copiedPhone, setCopiedPhone] = useState(false);
   const [mailMenuOpen, setMailMenuOpen] = useState(false);
   const mailMenuRef = useRef<HTMLDivElement>(null);
-  const [selectedService, setSelectedService] = useState('Social & Mail Creatives');
+  const [selectedService, setSelectedService] = useState('Branding');
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -68,6 +68,7 @@ export const ContactSection: React.FC = () => {
   const mailtoUrl = `mailto:${person.email}?subject=${mailSubject}`;
 
   const crafts = [
+    'Branding',
     'Social & Mail Creatives',
     'Brochures & Visiting Cards',
     'Event Posters & Certificates',
