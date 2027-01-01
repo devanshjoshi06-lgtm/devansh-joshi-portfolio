@@ -6,18 +6,16 @@ export const TestimonialsSection: React.FC = () => {
   return (
     <section id="testimonials" className="relative z-30 mx-auto w-full max-w-[1720px] px-4 sm:px-8 lg:px-12 xl:px-16 2xl:px-20 py-16 sm:py-20 select-none">
       {/* Bold Highlighted Header */}
-      <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
-        <div>
-          <div className="inline-flex items-center gap-2 rounded-full border border-line/80 bg-field/80 px-3.5 py-1 font-mono text-xs font-semibold tracking-wider text-mute uppercase backdrop-blur-md">
-            <MessageSquareQuote className="size-3.5 text-disc" />
-            <span>Client Feedback</span>
-          </div>
-          <h2 className="mt-3 font-headline text-4xl sm:text-6xl lg:text-[4.75rem] xl:text-[5.5rem] font-black uppercase tracking-[-0.03em] text-ink leading-[0.98]">
-            TRUSTED BY <span className="text-stroke-disc">TEAMS</span> &amp;{' '}
-            <span className="text-disc">BRANDS.</span>
-          </h2>
+      <div>
+        <div className="inline-flex items-center gap-2 rounded-full border border-line/80 bg-field/80 px-3.5 py-1 font-mono text-xs font-semibold tracking-wider text-mute uppercase backdrop-blur-md">
+          <MessageSquareQuote className="size-3.5 text-disc" />
+          <span>Client Feedback</span>
         </div>
-        <p className="max-w-md font-sans text-sm sm:text-base text-mute">
+        <h2 className="mt-3 font-headline text-4xl sm:text-6xl lg:text-[4.75rem] xl:text-[5.5rem] font-black uppercase tracking-[-0.03em] text-ink leading-[0.98]">
+          TRUSTED BY <span className="text-stroke-disc">TEAMS</span> &amp;{' '}
+          <span className="text-disc">BRANDS.</span>
+        </h2>
+        <p className="mt-0 sm:-mt-1.5 lg:-mt-2 font-sans text-lg sm:text-xl xl:text-[1.375rem] leading-snug text-mute">
           Short, direct feedback from leaders and collaborators across design sprints.
         </p>
       </div>
