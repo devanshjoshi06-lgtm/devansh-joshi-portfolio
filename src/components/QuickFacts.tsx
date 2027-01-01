@@ -1,6 +1,15 @@
 import React, { useState } from 'react';
 import { person, quickStats } from '../content';
 import { ArrowUpRight, Sparkles, MapPin } from 'lucide-react';
+import { SoftwareLogo } from './SoftwareLogo';
+
+const CORE_LOGOS = [
+  { code: 'Ps', label: 'Adobe Photoshop' },
+  { code: 'Ai', label: 'Adobe Illustrator' },
+  { code: 'Id', label: 'Adobe InDesign' },
+  { code: 'Lr', label: 'Adobe Lightroom' },
+  { code: 'Cdr', label: 'CorelDRAW' },
+];
 
 const MARQUEE_SPECIALTIES = [
   { label: 'SOCIAL CREATIVES', accent: false },
@@ -86,9 +95,17 @@ export const QuickFacts: React.FC = () => {
               </span>
 
               <div className="mt-3">
-                <div className="font-display text-2xl sm:text-3xl font-black tracking-tight text-ink group-hover:text-disc transition-colors">
-                  {stat.value === 'toolkit' ? 'Ps · Ai · Id · Lr · Cdr' : stat.value}
-                </div>
+                {stat.value === 'toolkit' ? (
+                  <div className="flex flex-wrap items-center gap-1.5 sm:gap-2 py-0.5">
+                    {CORE_LOGOS.map((app) => (
+                      <SoftwareLogo key={app.code} code={app.code} size="sm" title={app.label} />
+                    ))}
+                  </div>
+                ) : (
+                  <div className="font-display text-2xl sm:text-3xl font-black tracking-tight text-ink group-hover:text-disc transition-colors">
+                    {stat.value}
+                  </div>
+                )}
                 <p className="mt-1.5 font-sans text-xs sm:text-sm text-mute leading-snug">
                   {stat.sub}
                 </p>
@@ -121,7 +138,7 @@ export const QuickFacts: React.FC = () => {
                     item.accent ? 'text-ink/50' : 'text-disc'
                   }`}
                 >
-                  <svg viewBox="0 0 16 16" fill="currentColor" className="size-3 shrink-0">
+                  <svg viewBox="0 0 16 16" fill="currentColor" className="size-4 sm:size-[18px] shrink-0">
                     <path d="M8 0 L10.2 5.8 L16 8 L10.2 10.2 L8 16 L5.8 10.2 L0 8 L5.8 5.8 Z" />
                   </svg>
                 </span>
