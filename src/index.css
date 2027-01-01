@@ -35,7 +35,8 @@
 }
 
 @theme {
-  --font-display: 'Rubik', 'Syne', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Syne', 'Satoshi', ui-sans-serif, system-ui, sans-serif;
+  --font-headline: 'Rubik', 'Syne', ui-sans-serif, system-ui, sans-serif;
   --font-creative: 'Syne', 'Satoshi', ui-sans-serif, system-ui, sans-serif;
   --font-sans: 'Syne', 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
   --font-serif: 'Instrument Serif', Georgia, serif;
