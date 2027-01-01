@@ -54,7 +54,7 @@ export const ServicesSection: React.FC = () => {
                   </span>
                 </div>
 
-                <h3 className="mt-2.5 font-display text-2xl sm:text-3xl font-black tracking-tight text-ink group-hover:text-disc transition-colors">
+                <h3 className="mt-2.5 font-display text-2xl sm:text-[1.85rem] lg:text-[2rem] font-black tracking-tight text-ink group-hover:text-disc transition-colors origin-left [transform:scaleX(1.05)_scaleY(1.12)] pr-6">
                   {service.title}
                 </h3>
                 <p className="mt-1.5 font-sans text-sm sm:text-base text-mute leading-relaxed">

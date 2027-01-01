@@ -286,7 +286,7 @@ export const FeaturedWork: React.FC = () => {
 
                 {/* Minimalist Footer Bar: Brand Name + Arrow Only */}
                 <div className="flex items-center justify-between gap-4 border-t border-line/60 px-6 py-5 sm:px-7">
-                  <h3 className="font-display text-xl sm:text-2xl font-black tracking-tight text-ink group-hover:text-disc transition-colors">
+                  <h3 className="font-display text-2xl sm:text-[1.75rem] font-black tracking-tight text-ink group-hover:text-disc transition-colors origin-left [transform:scaleX(1.05)_scaleY(1.12)] pr-3">
                     {brand.name}
                   </h3>
                   <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-page border border-line/70 text-ink transition-all duration-300 group-hover:bg-disc group-hover:text-white group-hover:border-disc group-hover:rotate-12">
