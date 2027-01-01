@@ -159,8 +159,9 @@ export const Header: React.FC<HeaderProps> = ({ dark, onToggleTheme }) => {
           <button
             type="button"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+            aria-expanded={mobileMenuOpen}
             aria-label="Toggle navigation menu"
-            className="flex sm:hidden size-7.5 items-center justify-center rounded-full border border-subtle/40 bg-card/60 text-ink backdrop-blur-md transition-all active:scale-95"
+            className="flex sm:hidden size-8 items-center justify-center rounded-full border border-line/80 bg-page/75 text-ink backdrop-blur-md transition-all duration-200 hover:bg-field active:scale-95"
           >
             {mobileMenuOpen ? <X className="size-4" /> : <Menu className="size-4" />}
           </button>
@@ -168,9 +169,15 @@ export const Header: React.FC<HeaderProps> = ({ dark, onToggleTheme }) => {
       </div>
 
       {/* Mobile Expandable Frosted Glass Menu Dropdown */}
-      {mobileMenuOpen && (
+      <div
+        className={`sm:hidden mx-auto w-full max-w-full overflow-hidden transition-all duration-300 ease-out ${
+          mobileMenuOpen
+            ? 'mt-2 max-h-96 opacity-100 translate-y-0'
+            : 'mt-0 max-h-0 opacity-0 -translate-y-2 pointer-events-none'
+        }`}
+      >
         <div
-          className="sm:hidden mt-2 mx-auto w-full max-w-full rounded-2xl border p-3 transition-all duration-300"
+          className="rounded-2xl border p-3"
           style={{
             background: dark
               ? 'rgba(15, 17, 23, 0.94)'
@@ -184,12 +191,15 @@ export const Header: React.FC<HeaderProps> = ({ dark, onToggleTheme }) => {
           }}
         >
           <div className="flex flex-col gap-1">
-            {nav.map((item) => (
+            {nav.map((item, idx) => (
               <a
                 key={item.href}
                 href={item.href}
                 onClick={() => setMobileMenuOpen(false)}
-                className="flex items-center justify-between rounded-xl px-4 py-2.5 font-creative text-[13px] font-bold tracking-[0.12em] text-ink uppercase transition-colors hover:bg-white/[0.08] active:bg-white/[0.12]"
+                style={{
+                  transitionDelay: mobileMenuOpen ? `${idx * 35}ms` : '0ms',
+                }}
+                className="flex items-center justify-between rounded-xl px-4 py-2.5 font-creative text-[13px] font-bold tracking-[0.12em] text-ink uppercase transition-all hover:bg-disc/10 active:bg-disc/15 active:scale-[0.99]"
               >
                 <span>{item.label}</span>
                 <span className="text-disc text-xs">→</span>
@@ -197,7 +207,7 @@ export const Header: React.FC<HeaderProps> = ({ dark, onToggleTheme }) => {
             ))}
           </div>
         </div>
-      )}
+      </div>
     </header>
   );
 };

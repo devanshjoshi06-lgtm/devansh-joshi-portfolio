@@ -180,6 +180,35 @@ body {
   animation: float-slow 4.5s ease-in-out infinite;
 }
 
+@keyframes float-card {
+  0%, 100% {
+    transform: translate3d(0, 0px, 0);
+  }
+  50% {
+    transform: translate3d(0, -6px, 0);
+  }
+}
+
+.animate-float {
+  animation: float-card 4s ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes hero-pop-in {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0) scale(0.97);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+.animate-hero-in {
+  animation: hero-pop-in 0.65s cubic-bezier(0.22, 1.12, 0.36, 1) both;
+}
+
 @keyframes beam-scan {
   0% {
     top: 0%;

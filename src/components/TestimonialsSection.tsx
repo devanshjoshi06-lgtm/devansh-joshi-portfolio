@@ -25,7 +25,9 @@ export const TestimonialsSection: React.FC = () => {
         {testimonials.map((item, idx) => (
           <div
             key={idx}
-            className="group relative flex flex-col justify-between rounded-3xl border border-line/80 bg-field/70 p-7 sm:p-8 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:border-disc/40 hover:shadow-xl"
+            data-reveal="pop"
+            style={{ transitionDelay: `${(idx % 2) * 80}ms` }}
+            className="group relative flex flex-col justify-between rounded-3xl border border-line/80 bg-field/70 p-6 sm:p-8 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:border-disc/40 hover:shadow-xl active:scale-[0.985]"
           >
             <div>
               <Quote className="size-7 text-disc/70 group-hover:text-disc transition-colors" />

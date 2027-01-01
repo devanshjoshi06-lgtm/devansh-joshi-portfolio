@@ -173,12 +173,12 @@ export const FeaturedWork: React.FC = () => {
         </div>
 
         {/* Dual View Switcher: By Brand vs By Work Type */}
-        <div className="flex flex-col items-start lg:items-end gap-3 shrink-0">
-          <div className="inline-flex items-center gap-1.5 rounded-2xl border border-line/80 bg-field/85 p-1.5 backdrop-blur-md shadow-xs">
+        <div className="flex flex-col items-start lg:items-end gap-3 shrink-0 w-full sm:w-auto">
+          <div className="inline-flex w-full sm:w-auto items-center justify-center gap-1 sm:gap-1.5 rounded-2xl border border-line/80 bg-field/85 p-1.5 backdrop-blur-md shadow-xs">
             <button
               type="button"
               onClick={() => setViewMode('brand')}
-              className={`inline-flex items-center gap-2 whitespace-nowrap rounded-xl px-4 py-2 font-mono text-xs font-bold uppercase tracking-wider transition-all cursor-pointer ${
+              className={`flex-1 sm:flex-initial justify-center inline-flex items-center gap-1.5 sm:gap-2 whitespace-nowrap rounded-xl px-3 sm:px-4 py-2 font-mono text-[11px] sm:text-xs font-bold uppercase tracking-wider transition-all active:scale-95 cursor-pointer ${
                 viewMode === 'brand'
                   ? 'bg-disc text-white shadow-md'
                   : 'text-mute hover:text-ink hover:bg-page/60'
@@ -190,7 +190,7 @@ export const FeaturedWork: React.FC = () => {
             <button
               type="button"
               onClick={() => setViewMode('type')}
-              className={`inline-flex items-center gap-2 whitespace-nowrap rounded-xl px-4 py-2 font-mono text-xs font-bold uppercase tracking-wider transition-all cursor-pointer ${
+              className={`flex-1 sm:flex-initial justify-center inline-flex items-center gap-1.5 sm:gap-2 whitespace-nowrap rounded-xl px-3 sm:px-4 py-2 font-mono text-[11px] sm:text-xs font-bold uppercase tracking-wider transition-all active:scale-95 cursor-pointer ${
                 viewMode === 'type'
                   ? 'bg-disc text-white shadow-md'
                   : 'text-mute hover:text-ink hover:bg-page/60'
@@ -261,10 +261,10 @@ export const FeaturedWork: React.FC = () => {
                     })`,
                     transition: isHovered ? 'transform 0.08s ease-out' : 'transform 0.45s ease-out',
                   }}
-                  className="h-full group relative flex flex-col overflow-hidden rounded-3xl border border-line/80 bg-field/70 backdrop-blur-md cursor-pointer transition-all duration-300 hover:border-disc/50 hover:shadow-2xl"
+                  className="h-full group relative flex flex-col overflow-hidden rounded-3xl border border-line/80 bg-field/70 backdrop-blur-md cursor-pointer transition-all duration-300 hover:border-disc/50 hover:shadow-2xl active:scale-[0.99]"
                 >
                 {/* Edge-to-Edge Showstopper Artboard Stage */}
-                <div className="relative h-76 sm:h-84 lg:h-[24rem] w-full overflow-hidden bg-[#080b12]">
+                <div className="relative h-64 sm:h-84 lg:h-[24rem] w-full overflow-hidden bg-[#080b12]">
                   {brand.coverImage ? (
                     <img
                       src={brand.coverImage}
@@ -275,18 +275,18 @@ export const FeaturedWork: React.FC = () => {
                     <BrandArtboardPreview brand={brand} />
                   )}
 
-                  {/* Subtle Hover Explore Pill */}
-                  <div className="pointer-events-none absolute inset-0 z-30 flex items-end justify-center pb-5 bg-gradient-to-t from-black/55 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100">
-                    <span className="inline-flex items-center gap-2 rounded-full bg-white/95 px-4 py-2 font-mono text-[11px] font-bold tracking-wider text-slate-950 shadow-2xl uppercase backdrop-blur-md">
-                      <Eye className="size-3.5 text-disc" />
+                  {/* Subtle Hover Explore Pill (Compact always-available hint on mobile, full center pill on hover) */}
+                  <div className="pointer-events-none absolute inset-0 z-30 flex items-end justify-center pb-4 sm:pb-5 bg-gradient-to-t from-black/45 sm:from-black/55 via-transparent to-transparent opacity-100 sm:opacity-0 transition-opacity duration-300 sm:group-hover:opacity-100">
+                    <span className="inline-flex items-center gap-1.5 sm:gap-2 rounded-full bg-white/95 px-3.5 sm:px-4 py-1.5 sm:py-2 font-mono text-[10px] sm:text-[11px] font-bold tracking-wider text-slate-950 shadow-2xl uppercase backdrop-blur-md">
+                      <Eye className="size-3 sm:size-3.5 text-disc" />
                       <span>Explore Works</span>
                     </span>
                   </div>
                 </div>
 
                 {/* Minimalist Footer Bar: Brand Name + Arrow Only */}
-                <div className="flex items-center justify-between gap-4 border-t border-line/60 px-6 py-5 sm:px-7">
-                  <h3 className="font-display text-[1.65rem] sm:text-[1.95rem] font-black tracking-tight text-ink group-hover:text-disc transition-colors origin-left [transform:scaleX(1.10)_scaleY(1.12)] pr-5">
+                <div className="flex items-center justify-between gap-3 sm:gap-4 border-t border-line/60 px-5 py-4 sm:px-7 sm:py-5">
+                  <h3 className="min-w-0 font-display text-[1.35rem] sm:text-[1.95rem] font-black tracking-tight text-ink group-hover:text-disc transition-colors origin-left [transform:scaleX(1.04)_scaleY(1.08)] sm:[transform:scaleX(1.10)_scaleY(1.12)] pr-3 sm:pr-5">
                     {brand.name}
                   </h3>
                   <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-page border border-line/70 text-ink transition-all duration-300 group-hover:bg-disc group-hover:text-white group-hover:border-disc group-hover:rotate-12">
@@ -382,12 +382,12 @@ export const FeaturedWork: React.FC = () => {
             aria-modal="true"
           >
             <div
-              className="relative w-full max-w-5xl max-h-[90vh] overflow-y-auto rounded-3xl border border-line/80 bg-field shadow-2xl p-6 sm:p-9 text-ink cursor-default"
+              className="relative w-full max-w-5xl max-h-[90vh] overflow-y-auto rounded-3xl border border-line/80 bg-field shadow-2xl p-5 sm:p-9 text-ink cursor-default"
               onClick={(e) => e.stopPropagation()}
             >
               <button
                 onClick={() => setActiveBrand(null)}
-                className="absolute top-5 right-5 z-20 flex size-9 items-center justify-center rounded-full border border-line bg-page text-ink hover:bg-line/40 active:scale-95 transition-all cursor-pointer"
+                className="absolute top-4 right-4 sm:top-5 sm:right-5 z-20 flex size-9 items-center justify-center rounded-full border border-line bg-page text-ink hover:bg-line/40 active:scale-95 transition-all cursor-pointer"
                 aria-label="Close Brand Showcase"
               >
                 <X className="size-4" />
@@ -658,7 +658,7 @@ export const FeaturedWork: React.FC = () => {
                         )
                       }
                       aria-label="Lightbox previous slide"
-                      className="absolute -left-2 sm:-left-14 top-1/2 -translate-y-1/2 flex size-10 sm:size-11 items-center justify-center rounded-full border border-white/20 bg-black/75 text-white hover:bg-disc hover:border-disc active:scale-95 transition-all cursor-pointer"
+                      className="absolute left-2 sm:-left-14 top-1/2 -translate-y-1/2 flex size-10 sm:size-11 items-center justify-center rounded-full border border-white/20 bg-black/75 text-white hover:bg-disc hover:border-disc active:scale-95 transition-all cursor-pointer"
                     >
                       <ChevronLeft className="size-5" />
                     </button>
@@ -670,7 +670,7 @@ export const FeaturedWork: React.FC = () => {
                         )
                       }
                       aria-label="Lightbox next slide"
-                      className="absolute -right-2 sm:-right-14 top-1/2 -translate-y-1/2 flex size-10 sm:size-11 items-center justify-center rounded-full border border-white/20 bg-black/75 text-white hover:bg-disc hover:border-disc active:scale-95 transition-all cursor-pointer"
+                      className="absolute right-2 sm:-right-14 top-1/2 -translate-y-1/2 flex size-10 sm:size-11 items-center justify-center rounded-full border border-white/20 bg-black/75 text-white hover:bg-disc hover:border-disc active:scale-95 transition-all cursor-pointer"
                     >
                       <ChevronRight className="size-5" />
                     </button>
@@ -752,7 +752,7 @@ const BrandArtboardPreview: React.FC<{ brand: BrandShowcase }> = ({ brand }) => 
               <img
                 src="/work/big-media/thumb/logo.png"
                 alt="B.I.G Media"
-                className="relative h-12 sm:h-16 lg:h-[4.5rem] w-auto object-contain drop-shadow-[0_10px_24px_rgba(0,0,0,0.75)]"
+                className="relative h-9 sm:h-16 lg:h-[4.5rem] w-auto object-contain drop-shadow-[0_10px_24px_rgba(0,0,0,0.75)]"
               />
             </div>
 
@@ -800,7 +800,7 @@ const BrandArtboardPreview: React.FC<{ brand: BrandShowcase }> = ({ brand }) => 
             <img
               src="/work/bombay-coffee/thumb/logo.png"
               alt="Bombay Coffee Co."
-              className="h-12 sm:h-14 w-auto object-contain drop-shadow-[0_6px_14px_rgba(56,29,18,0.18)]"
+              className="h-10 sm:h-14 w-auto object-contain drop-shadow-[0_6px_14px_rgba(56,29,18,0.18)]"
             />
           </div>
 
@@ -812,10 +812,10 @@ const BrandArtboardPreview: React.FC<{ brand: BrandShowcase }> = ({ brand }) => 
                 <img
                   src="/work/bombay-coffee/thumb/iconic-espresso.png"
                   alt="Bombay Coffee Co. Iconic Espresso"
-                  className="h-36 sm:h-44 lg:h-48 w-auto object-contain drop-shadow-[0_18px_28px_rgba(24,10,5,0.48)]"
+                  className="h-28 sm:h-44 lg:h-48 w-auto object-contain drop-shadow-[0_18px_28px_rgba(24,10,5,0.48)]"
                 />
               </div>
-              <div className="mt-1 h-2.5 w-20 rounded-full bg-black/45 blur-md transition-all duration-500 group-hover:w-24 group-hover:bg-black/35" />
+              <div className="mt-1 h-2.5 w-16 sm:w-20 rounded-full bg-black/45 blur-md transition-all duration-500 group-hover:w-24 group-hover:bg-black/35" />
             </div>
 
             {/* Right Jar: Mocha Reserve */}
@@ -824,10 +824,10 @@ const BrandArtboardPreview: React.FC<{ brand: BrandShowcase }> = ({ brand }) => 
                 <img
                   src="/work/bombay-coffee/thumb/mocha-reserve.png"
                   alt="Bombay Coffee Co. Mocha Reserve"
-                  className="h-36 sm:h-44 lg:h-48 w-auto object-contain drop-shadow-[0_20px_30px_rgba(24,10,5,0.55)]"
+                  className="h-28 sm:h-44 lg:h-48 w-auto object-contain drop-shadow-[0_20px_30px_rgba(24,10,5,0.55)]"
                 />
               </div>
-              <div className="mt-1 h-2.5 w-20 rounded-full bg-black/45 blur-md transition-all duration-500 group-hover:w-24 group-hover:bg-black/35" />
+              <div className="mt-1 h-2.5 w-16 sm:w-20 rounded-full bg-black/45 blur-md transition-all duration-500 group-hover:w-24 group-hover:bg-black/35" />
             </div>
           </div>
 
@@ -863,31 +863,31 @@ const BrandArtboardPreview: React.FC<{ brand: BrandShowcase }> = ({ brand }) => 
           </div>
 
           {/* Balanced 2-Column Editorial Composition: Brand Logo + Showcased Poster */}
-          <div className="relative z-10 flex w-full max-w-[640px] items-center justify-center gap-6 sm:gap-10">
+          <div className="relative z-10 flex w-full max-w-[640px] items-center justify-center gap-4 sm:gap-10">
             {/* Left Column: Prominent Harjai Technologies Wordmark */}
             <div className="flex flex-col items-start justify-center transition-transform duration-500 ease-out group-hover:-translate-x-1.5 group-hover:scale-[1.04]">
               <img
                 src="/work/harjai-technologies/thumb/logo.png"
                 alt="Harjai Technologies"
-                className="h-12 sm:h-16 lg:h-[4.25rem] w-auto object-contain drop-shadow-[0_6px_16px_rgba(15,76,156,0.14)]"
+                className="h-9 sm:h-16 lg:h-[4.25rem] w-auto object-contain drop-shadow-[0_6px_16px_rgba(15,76,156,0.14)]"
               />
               <div className="mt-3 flex items-center gap-2">
-                <span className="h-1 w-10 rounded-full bg-[#0f4c9c] transition-all duration-500 group-hover:w-14" />
-                <span className="h-1 w-4 rounded-full bg-[#38bdf8]" />
+                <span className="h-1 w-8 sm:w-10 rounded-full bg-[#0f4c9c] transition-all duration-500 group-hover:w-14" />
+                <span className="h-1 w-3 sm:w-4 rounded-full bg-[#38bdf8]" />
               </div>
             </div>
 
             {/* Right Column: Floating Layered SHRM Tech 2026 Poster */}
             <div className="relative transition-all duration-500 ease-out rotate-3 group-hover:rotate-6 group-hover:translate-x-1.5 group-hover:-translate-y-1.5 group-hover:scale-105">
               {/* Offset Depth Frame */}
-              <div className="pointer-events-none absolute inset-0 translate-x-2.5 translate-y-2.5 rounded-2xl bg-[#0f4c9c]/12 border border-[#0f4c9c]/20 transition-transform duration-500 group-hover:translate-x-3.5 group-hover:translate-y-3.5" />
+              <div className="pointer-events-none absolute inset-0 translate-x-2 translate-y-2 sm:translate-x-2.5 sm:translate-y-2.5 rounded-2xl bg-[#0f4c9c]/12 border border-[#0f4c9c]/20 transition-transform duration-500 group-hover:translate-x-3.5 group-hover:translate-y-3.5" />
 
               <div className="animate-float">
                 <div className="relative overflow-hidden rounded-2xl border border-slate-200 bg-[#0b1026] shadow-[0_22px_50px_rgba(15,76,156,0.24)] ring-1 ring-slate-900/5 transition-all duration-500 group-hover:border-[#0f4c9c]/45 group-hover:shadow-[0_28px_60px_rgba(15,76,156,0.36)]">
                   <img
                     src="/work/harjai-technologies/thumb/design-2.jpg"
                     alt="Harjai Technologies — SHRM Tech 2026"
-                    className="size-44 sm:size-52 lg:size-56 object-cover"
+                    className="size-36 sm:size-52 lg:size-56 object-cover"
                   />
                 </div>
               </div>
@@ -928,14 +928,14 @@ const BrandArtboardPreview: React.FC<{ brand: BrandShowcase }> = ({ brand }) => 
             <img
               src="/work/harjai-talent/thumb/logo.png"
               alt="Harjai Talent"
-              className="h-11 sm:h-13 lg:h-14 w-auto object-contain drop-shadow-[0_8px_20px_rgba(0,0,0,0.4)]"
+              className="h-9 sm:h-13 lg:h-14 w-auto object-contain drop-shadow-[0_8px_20px_rgba(0,0,0,0.4)]"
             />
           </div>
 
           {/* Floating 2-Card Showcase */}
-          <div className="relative z-10 flex w-full max-w-[440px] items-center justify-center gap-4 sm:gap-5 my-auto">
+          <div className="relative z-10 flex w-full max-w-[440px] items-center justify-center gap-3 sm:gap-5 my-auto">
             {/* Left Card: Why Companies Trust Harjai Talent */}
-            <div className="relative flex-1 max-w-[185px] sm:max-w-[200px] -rotate-6 translate-y-1 transition-all duration-500 ease-out group-hover:-rotate-10 group-hover:-translate-x-2.5 group-hover:-translate-y-2 group-hover:scale-105">
+            <div className="relative flex-1 max-w-[140px] sm:max-w-[200px] -rotate-6 translate-y-1 transition-all duration-500 ease-out group-hover:-rotate-10 group-hover:-translate-x-2.5 group-hover:-translate-y-2 group-hover:scale-105">
               <div className="animate-float">
                 <div className="overflow-hidden rounded-2xl border border-[#38bdf8]/40 bg-[#081a30] shadow-[0_22px_50px_rgba(0,0,0,0.55)] ring-1 ring-white/15 transition-all duration-500 group-hover:border-[#38bdf8]/80 group-hover:shadow-[0_25px_60px_rgba(56,189,248,0.35)]">
                   <img
@@ -948,7 +948,7 @@ const BrandArtboardPreview: React.FC<{ brand: BrandShowcase }> = ({ brand }) => 
             </div>
 
             {/* Right Card: Top Hiring Trends */}
-            <div className="relative flex-1 max-w-[185px] sm:max-w-[200px] rotate-6 -translate-y-1 transition-all duration-500 ease-out group-hover:rotate-10 group-hover:translate-x-2.5 group-hover:-translate-y-2 group-hover:scale-105">
+            <div className="relative flex-1 max-w-[140px] sm:max-w-[200px] rotate-6 -translate-y-1 transition-all duration-500 ease-out group-hover:rotate-10 group-hover:translate-x-2.5 group-hover:-translate-y-2 group-hover:scale-105">
               <div className="animate-float" style={{ animationDelay: '1.0s' }}>
                 <div className="overflow-hidden rounded-2xl border border-[#38bdf8]/40 bg-[#081a30] shadow-[0_22px_50px_rgba(0,0,0,0.55)] ring-1 ring-white/15 transition-all duration-500 group-hover:border-[#38bdf8]/80 group-hover:shadow-[0_25px_60px_rgba(56,189,248,0.35)]">
                   <img
@@ -996,15 +996,15 @@ const BrandArtboardPreview: React.FC<{ brand: BrandShowcase }> = ({ brand }) => 
             <img
               src="/work/harjai-ai/thumb/logo.png"
               alt="Harjai.AI"
-              className="h-11 sm:h-13 lg:h-14 w-auto object-contain drop-shadow-[0_8px_20px_rgba(0,0,0,0.4)]"
+              className="h-9 sm:h-13 lg:h-14 w-auto object-contain drop-shadow-[0_8px_20px_rgba(0,0,0,0.4)]"
             />
             <span className="size-2.5 rounded-full bg-[#22d3ee] shadow-[0_0_12px_#22d3ee] animate-pulse" />
           </div>
 
           {/* Floating 2-Card AI Showcase */}
-          <div className="relative z-10 flex w-full max-w-[440px] items-center justify-center gap-4 sm:gap-5 my-auto">
+          <div className="relative z-10 flex w-full max-w-[440px] items-center justify-center gap-3 sm:gap-5 my-auto">
             {/* Left Card: SHRM Tech — Meet Stella */}
-            <div className="relative flex-1 max-w-[185px] sm:max-w-[200px] -rotate-6 translate-y-1 transition-all duration-500 ease-out group-hover:-rotate-10 group-hover:-translate-x-2.5 group-hover:-translate-y-2 group-hover:scale-105">
+            <div className="relative flex-1 max-w-[140px] sm:max-w-[200px] -rotate-6 translate-y-1 transition-all duration-500 ease-out group-hover:-rotate-10 group-hover:-translate-x-2.5 group-hover:-translate-y-2 group-hover:scale-105">
               <div className="animate-float">
                 <div className="overflow-hidden rounded-2xl border border-[#22d3ee]/45 bg-[#090d24] shadow-[0_22px_50px_rgba(0,0,0,0.6)] ring-1 ring-white/15 transition-all duration-500 group-hover:border-[#22d3ee]/85 group-hover:shadow-[0_25px_60px_rgba(34,211,238,0.35)]">
                   <img
@@ -1017,7 +1017,7 @@ const BrandArtboardPreview: React.FC<{ brand: BrandShowcase }> = ({ brand }) => 
             </div>
 
             {/* Right Card: Reinvent Hiring with AI */}
-            <div className="relative flex-1 max-w-[185px] sm:max-w-[200px] rotate-6 -translate-y-1 transition-all duration-500 ease-out group-hover:rotate-10 group-hover:translate-x-2.5 group-hover:-translate-y-2 group-hover:scale-105">
+            <div className="relative flex-1 max-w-[140px] sm:max-w-[200px] rotate-6 -translate-y-1 transition-all duration-500 ease-out group-hover:rotate-10 group-hover:translate-x-2.5 group-hover:-translate-y-2 group-hover:scale-105">
               <div className="animate-float" style={{ animationDelay: '1.0s' }}>
                 <div className="overflow-hidden rounded-2xl border border-[#a855f7]/45 bg-[#090d24] shadow-[0_22px_50px_rgba(0,0,0,0.6)] ring-1 ring-white/15 transition-all duration-500 group-hover:border-[#a855f7]/85 group-hover:shadow-[0_25px_60px_rgba(168,85,247,0.35)]">
                   <img
@@ -1053,31 +1053,31 @@ const BrandArtboardPreview: React.FC<{ brand: BrandShowcase }> = ({ brand }) => 
           </div>
 
           {/* Balanced 2-Column Editorial Composition: Brand Logo + Showcased Poster */}
-          <div className="relative z-10 flex w-full max-w-[640px] items-center justify-center gap-6 sm:gap-10">
+          <div className="relative z-10 flex w-full max-w-[640px] items-center justify-center gap-4 sm:gap-10">
             {/* Left Column: Prominent HGG Wordmark */}
             <div className="flex flex-col items-start justify-center transition-transform duration-500 ease-out group-hover:-translate-x-1.5 group-hover:scale-[1.04]">
               <img
                 src="/work/hgg/thumb/logo.png"
                 alt="HGG — Harjai Global Gurukul"
-                className="h-14 sm:h-18 lg:h-20 w-auto object-contain drop-shadow-[0_6px_16px_rgba(3,78,162,0.14)]"
+                className="h-10 sm:h-18 lg:h-20 w-auto object-contain drop-shadow-[0_6px_16px_rgba(3,78,162,0.14)]"
               />
               <div className="mt-3 flex items-center gap-2">
-                <span className="h-1 w-10 rounded-full bg-[#034ea2] transition-all duration-500 group-hover:w-14" />
-                <span className="h-1 w-4 rounded-full bg-[#38bdf8]" />
+                <span className="h-1 w-8 sm:w-10 rounded-full bg-[#034ea2] transition-all duration-500 group-hover:w-14" />
+                <span className="h-1 w-3 sm:w-4 rounded-full bg-[#38bdf8]" />
               </div>
             </div>
 
             {/* Right Column: Floating Layered Campaign Poster */}
             <div className="relative transition-all duration-500 ease-out rotate-3 group-hover:rotate-6 group-hover:translate-x-1.5 group-hover:-translate-y-1.5 group-hover:scale-105">
               {/* Offset Depth Frame */}
-              <div className="pointer-events-none absolute inset-0 translate-x-2.5 translate-y-2.5 rounded-2xl bg-[#034ea2]/12 border border-[#034ea2]/20 transition-transform duration-500 group-hover:translate-x-3.5 group-hover:translate-y-3.5" />
+              <div className="pointer-events-none absolute inset-0 translate-x-2 translate-y-2 sm:translate-x-2.5 sm:translate-y-2.5 rounded-2xl bg-[#034ea2]/12 border border-[#034ea2]/20 transition-transform duration-500 group-hover:translate-x-3.5 group-hover:translate-y-3.5" />
 
               <div className="animate-float">
                 <div className="relative overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-[0_22px_50px_rgba(3,78,162,0.22)] ring-1 ring-slate-900/5 transition-all duration-500 group-hover:border-[#034ea2]/45 group-hover:shadow-[0_28px_60px_rgba(3,78,162,0.34)]">
                   <img
                     src="/work/hgg/thumb/design-1.jpg"
                     alt="HGG — Study in India Campaign"
-                    className="size-44 sm:size-52 lg:size-56 object-cover"
+                    className="size-36 sm:size-52 lg:size-56 object-cover"
                   />
                 </div>
               </div>

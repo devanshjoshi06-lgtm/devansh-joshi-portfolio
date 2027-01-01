@@ -47,9 +47,9 @@ export const QuickFacts: React.FC = () => {
   return (
     <section className="relative z-30 mx-auto w-full max-w-[1720px] px-4 sm:px-8 lg:px-12 xl:px-16 2xl:px-20 pt-6 pb-10 select-none">
       {/* Studio Availability Strip */}
-      <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-line/80 bg-field/80 px-5 py-3.5 shadow-sm backdrop-blur-xl">
-        <div className="flex flex-wrap items-center gap-3">
-          <span className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-1 font-mono text-xs font-semibold text-emerald-500 dark:text-emerald-400">
+      <div className="flex flex-wrap items-center justify-between gap-3 sm:gap-4 rounded-2xl border border-line/80 bg-field/80 px-4 sm:px-5 py-3 sm:py-3.5 shadow-sm backdrop-blur-xl">
+        <div className="flex flex-wrap items-center gap-2.5 sm:gap-3">
+          <span className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 sm:px-3.5 py-1 font-mono text-[11px] sm:text-xs font-semibold text-emerald-500 dark:text-emerald-400">
             <span className="relative flex size-2">
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
               <span className="relative inline-flex size-2 rounded-full bg-emerald-500" />
@@ -57,15 +57,15 @@ export const QuickFacts: React.FC = () => {
             <span>{person.availability}</span>
           </span>
 
-          <span className="hidden sm:inline-flex items-center gap-1.5 font-sans text-sm font-medium text-mute">
-            <MapPin className="size-3.5 text-disc" />
-            <span>{person.location} · Open for Creative Projects</span>
+          <span className="inline-flex items-center gap-1.5 font-sans text-xs sm:text-sm font-medium text-mute">
+            <MapPin className="size-3.5 text-disc shrink-0" />
+            <span>{person.location}<span className="hidden sm:inline"> · Open for Creative Projects</span></span>
           </span>
         </div>
 
         <a
           href="#contact"
-          className="group inline-flex items-center gap-2 rounded-full bg-disc px-5 py-2 font-mono text-xs font-bold tracking-wider text-white uppercase shadow-md transition-all hover:bg-disc/90 hover:scale-105 active:scale-95"
+          className="group w-full sm:w-auto justify-center inline-flex items-center gap-2 rounded-full bg-disc px-5 py-2 font-mono text-xs font-bold tracking-wider text-white uppercase shadow-md transition-all hover:bg-disc/90 hover:scale-105 active:scale-95"
         >
           <Sparkles className="size-3.5" />
           <span>Hire Me</span>
@@ -88,7 +88,7 @@ export const QuickFacts: React.FC = () => {
                 transform: `rotateY(${tilt.x}deg) rotateX(${tilt.y}deg) translateZ(${isHovered ? '8px' : '0px'})`,
                 transition: isHovered ? 'transform 0.08s ease-out' : 'transform 0.4s ease-out',
               }}
-              className="group relative flex flex-col justify-between overflow-hidden rounded-3xl border border-line/80 bg-field/70 p-5 sm:p-6 backdrop-blur-md cursor-pointer transition-shadow duration-300 hover:border-disc/50 hover:shadow-xl"
+              className="group relative flex flex-col justify-between overflow-hidden rounded-3xl border border-line/80 bg-field/70 p-4 sm:p-6 backdrop-blur-md cursor-pointer transition-all duration-300 hover:border-disc/50 hover:shadow-xl active:scale-[0.98]"
             >
               <span className="font-mono text-xs font-semibold uppercase tracking-wider text-disc">
                 {stat.label}

@@ -78,7 +78,7 @@ export default function App() {
           }
         }
       },
-      { threshold: 0.06, rootMargin: '0px 0px -36px 0px' }
+      { threshold: 0.04, rootMargin: '0px 0px -16px 0px' }
     );
 
     const observeAll = () => {
@@ -171,10 +171,10 @@ export default function App() {
             {/* Top Marked Area: Headline + Body Text (Balanced breathing room below floating header bar) */}
             <div className="relative z-20 w-full text-center px-4 sm:px-6 mt-2 sm:mt-4 lg:mt-5 mb-2 sm:mb-3 select-none max-w-[1720px] mx-auto flex flex-col items-center">
               {/* Mobile Only: Top Announcement Pill from Left Flank */}
-              <div className="lg:hidden mb-2.5">
+              <div className="lg:hidden mb-3 animate-hero-in">
                 <a
                   href="#contact"
-                  className="group inline-flex items-center gap-2 rounded-full border border-line/75 bg-field/75 px-3 py-1 shadow-xs backdrop-blur-md text-[11.5px] text-ink/90 transition-all active:scale-95"
+                  className="group inline-flex items-center gap-2 rounded-full border border-line/75 bg-field/75 px-3.5 py-1.5 shadow-xs backdrop-blur-md text-[12px] text-ink/90 transition-all active:scale-95"
                 >
                   <span className="relative flex size-2">
                     <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
@@ -188,8 +188,8 @@ export default function App() {
               </div>
 
               <h1
-                className="font-black text-[clamp(1.85rem,7.6vw,3rem)] md:text-[clamp(2.2rem,5.4vw,6.2rem)] tracking-[-0.04em] uppercase whitespace-normal md:whitespace-nowrap md:w-fit text-ink leading-[1.06] md:leading-none mb-0 transition-colors duration-300 text-balance md:[transform:scaleX(0.92)_scaleY(1.28)] [transform:scaleY(1.18)] origin-center"
-                style={{ fontFamily: "'Rubik', 'Syne', sans-serif" }}
+                className="animate-hero-in font-black text-[clamp(1.85rem,7.6vw,3rem)] md:text-[clamp(2.2rem,5.4vw,6.2rem)] tracking-[-0.04em] uppercase whitespace-normal md:whitespace-nowrap md:w-fit text-ink leading-[1.06] md:leading-none py-1 md:py-0 mb-2 md:mb-0 transition-colors duration-300 text-balance md:[transform:scaleX(0.92)_scaleY(1.28)] [transform:scaleY(1.18)] origin-center"
+                style={{ fontFamily: "'Rubik', 'Syne', sans-serif", animationDelay: '70ms' }}
               >
                 <span>DESIGN THAT </span>
                 <span
@@ -206,13 +206,16 @@ export default function App() {
                   PURPOSE.
                 </span>
               </h1>
-              <p className="font-sans text-base sm:text-lg md:text-[clamp(15px,1.88vw,28px)] text-mute font-medium tracking-normal whitespace-normal md:whitespace-nowrap mt-1 md:mt-0.5 max-w-md sm:max-w-xl md:max-w-none text-balance">
+              <p
+                className="animate-hero-in font-sans text-base sm:text-lg md:text-[clamp(15px,1.88vw,28px)] text-mute font-medium tracking-normal whitespace-normal md:whitespace-nowrap mt-1 md:mt-0.5 max-w-md sm:max-w-xl md:max-w-none text-balance"
+                style={{ animationDelay: '140ms' }}
+              >
                 Crafting intentional brand identities, bespoke typography, and kinetic visual systems that elevate ambitious brands.
               </p>
             </div>
 
             {/* Centered Avatar Stage with Dimensional Backdrop Watermark directly behind it */}
-            <div className="relative z-20 w-full flex items-center justify-center">
+            <div className="relative z-20 w-full flex items-center justify-center animate-hero-in" style={{ animationDelay: '190ms' }}>
               {/* Dimensional Backdrop Watermark positioned directly behind the avatar's shoulders & collar */}
               <div
                 className="pointer-events-none absolute inset-x-0 top-[68%] sm:top-[70%] -translate-y-1/2 z-0 select-none overflow-hidden px-2 text-center transition-transform duration-300 ease-out"
@@ -241,7 +244,10 @@ export default function App() {
             </div>
 
             {/* Mobile / Tablet View (< lg): Centered Haziq-style greeting, Roles & CTAs */}
-            <div className="relative z-20 mx-auto mt-2 mb-4 max-w-md px-4 text-center lg:hidden flex flex-col items-center">
+            <div
+              className="relative z-20 mx-auto mt-2 mb-5 max-w-md px-4 text-center lg:hidden flex flex-col items-center animate-hero-in"
+              style={{ animationDelay: '260ms' }}
+            >
               {/* Stacked Roles from Left Flank rendered prominently on Mobile */}
               <div className="mb-2.5">
                 <span className="inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 font-display text-[13px] sm:text-[15px] font-bold tracking-tight text-ink">

@@ -35,7 +35,7 @@ export const ServicesSection: React.FC = () => {
                 key={service.id}
                 onMouseEnter={() => setActiveServiceId(service.id)}
                 onClick={() => setActiveServiceId(service.id)}
-                className={`group relative flex flex-1 flex-col justify-center overflow-hidden rounded-3xl border p-6 sm:p-7 backdrop-blur-md transition-all duration-300 cursor-pointer ${
+                className={`group relative flex flex-1 flex-col justify-center overflow-hidden rounded-3xl border p-5 sm:p-7 backdrop-blur-md transition-all duration-300 cursor-pointer active:scale-[0.985] ${
                   isActive
                     ? 'border-disc bg-field/95 shadow-xl -translate-y-0.5'
                     : 'border-line/70 bg-field/55 hover:border-ink/30 hover:bg-field/80'
@@ -43,16 +43,16 @@ export const ServicesSection: React.FC = () => {
               >
                 {isActive && <div className="pointer-events-none absolute top-0 left-0 h-full w-1.5 bg-disc" />}
 
-                <div className="flex items-center justify-between gap-3">
-                  <span className={`font-mono text-xs font-bold tracking-widest uppercase ${isActive ? 'text-disc' : 'text-mute'}`}>
+                <div className="flex items-center justify-between gap-2 sm:gap-3">
+                  <span className={`font-mono text-[11px] sm:text-xs font-bold tracking-widest uppercase ${isActive ? 'text-disc' : 'text-mute'}`}>
                     {service.number} // DISCIPLINE
                   </span>
-                  <span className="rounded-full border border-line/70 bg-page/70 px-3 py-0.5 font-mono text-[11px] font-medium text-ink/80">
+                  <span className="shrink-0 rounded-full border border-line/70 bg-page/70 px-2.5 sm:px-3 py-0.5 font-mono text-[10px] sm:text-[11px] font-medium text-ink/80">
                     {service.timeline}
                   </span>
                 </div>
 
-                <h3 className="mt-2.5 font-display text-2xl sm:text-[2rem] lg:text-[2.2rem] font-black tracking-tight text-ink group-hover:text-disc transition-colors origin-left [transform:scaleX(1.10)_scaleY(1.12)] pr-10">
+                <h3 className="mt-2.5 font-display text-[1.35rem] sm:text-[2rem] lg:text-[2.2rem] font-black tracking-tight text-ink group-hover:text-disc transition-colors origin-left [transform:scaleX(1.04)_scaleY(1.06)] sm:[transform:scaleX(1.10)_scaleY(1.12)] pr-4 sm:pr-10">
                   {service.title}
                 </h3>
                 <p className="mt-1.5 font-sans text-sm sm:text-base text-mute leading-relaxed">
@@ -65,23 +65,23 @@ export const ServicesSection: React.FC = () => {
 
         {/* Right: Dynamic Visual Studio Artboard + 4 Clean Deliverables */}
         <div className="flex lg:col-span-6">
-          <div className="flex w-full flex-col justify-between rounded-3xl border border-line/80 bg-page/90 p-6 sm:p-8 shadow-2xl backdrop-blur-xl">
-            <div className="flex items-center justify-between border-b border-line/60 pb-4">
-              <div className="flex items-center gap-2">
-                <span className="size-2.5 rounded-full bg-red-400" />
-                <span className="size-2.5 rounded-full bg-yellow-400" />
-                <span className="size-2.5 rounded-full bg-emerald-400" />
-                <span className="ml-2 font-mono text-xs font-bold text-ink uppercase">
+          <div className="flex w-full flex-col justify-between rounded-3xl border border-line/80 bg-page/90 p-5 sm:p-8 shadow-2xl backdrop-blur-xl">
+            <div className="flex items-center justify-between gap-2 border-b border-line/60 pb-4">
+              <div className="flex min-w-0 items-center gap-2">
+                <span className="size-2.5 shrink-0 rounded-full bg-red-400" />
+                <span className="size-2.5 shrink-0 rounded-full bg-yellow-400" />
+                <span className="size-2.5 shrink-0 rounded-full bg-emerald-400" />
+                <span className="ml-1 sm:ml-2 truncate font-mono text-[11px] sm:text-xs font-bold text-ink uppercase">
                   STUDIO // {activeService.title}
                 </span>
               </div>
-              <span className="rounded-full border border-line bg-field px-2.5 py-0.5 font-mono text-[11px] text-disc font-bold">
+              <span className="shrink-0 rounded-full border border-line bg-field px-2.5 py-0.5 font-mono text-[10px] sm:text-[11px] text-disc font-bold">
                 LIVE ARTBOARD
               </span>
             </div>
 
             {/* Animated Visual Artboard Stage */}
-            <div className="mt-6 flex-1 min-h-64 sm:min-h-72 xl:min-h-80 w-full rounded-2xl border border-line/60 bg-field/60 p-6 relative flex items-center justify-center overflow-hidden">
+            <div className="mt-5 sm:mt-6 flex-1 min-h-56 sm:min-h-72 xl:min-h-80 w-full rounded-2xl border border-line/60 bg-field/60 p-4 sm:p-6 relative flex items-center justify-center overflow-hidden">
               <ServiceLiveArtboard serviceId={activeServiceId} />
             </div>
 
@@ -94,15 +94,15 @@ export const ServicesSection: React.FC = () => {
               {activeService.deliverables.map((item, i) => (
                 <span
                   key={i}
-                  className="inline-flex items-center gap-1.5 rounded-full border border-line/70 bg-field/80 px-3.5 py-1.5 font-mono text-xs font-medium text-ink"
+                  className="inline-flex items-center gap-1.5 rounded-full border border-line/70 bg-field/80 px-3 sm:px-3.5 py-1.5 font-mono text-[11px] sm:text-xs font-medium text-ink"
                 >
-                  <CheckCircle2 className="size-3.5 text-disc" />
+                  <CheckCircle2 className="size-3.5 text-disc shrink-0" />
                   <span>{item}</span>
                 </span>
               ))}
             </div>
 
-            <div className="mt-6 flex items-center justify-between border-t border-line/60 pt-5">
+            <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-line/60 pt-5">
               <div className="flex items-center gap-2 font-mono text-xs text-mute">
                 <Layers className="size-4 text-disc" />
                 <span>Turnaround: <strong className="text-ink">{activeService.timeline}</strong></span>
@@ -187,11 +187,11 @@ const ServiceLiveArtboard: React.FC<{ serviceId: string }> = ({ serviceId }) => 
       </div>
 
       {/* Floating 3-Piece Real Work Collage */}
-      <div className="relative z-10 flex w-full items-center justify-center gap-3 sm:gap-5 my-auto px-2">
+      <div className="relative z-10 flex w-full items-center justify-center gap-2.5 sm:gap-5 my-auto px-1 sm:px-2">
         {/* Left Tilted Artwork */}
-        <div className="hidden sm:block w-32 md:w-36 -rotate-6 translate-y-2 transition-all duration-500 group-hover/artboard:-rotate-10 group-hover/artboard:-translate-x-2">
+        <div className="w-20 sm:w-32 md:w-36 -rotate-6 translate-y-2 transition-all duration-500 group-hover/artboard:-rotate-10 group-hover/artboard:-translate-x-2">
           <div className="animate-float">
-            <div className="overflow-hidden rounded-xl border border-white/15 bg-[#0e121d] shadow-2xl ring-1 ring-black/20">
+            <div className="overflow-hidden rounded-lg sm:rounded-xl border border-white/15 bg-[#0e121d] shadow-2xl ring-1 ring-black/20">
               <img
                 src={left.src}
                 alt={left.alt}
@@ -202,9 +202,9 @@ const ServiceLiveArtboard: React.FC<{ serviceId: string }> = ({ serviceId }) => 
         </div>
 
         {/* Center Focal Artwork */}
-        <div className="relative z-20 w-44 sm:w-52 md:w-56 transition-all duration-500 group-hover/artboard:scale-105 group-hover/artboard:-translate-y-1">
+        <div className="relative z-20 w-36 sm:w-52 md:w-56 transition-all duration-500 group-hover/artboard:scale-105 group-hover/artboard:-translate-y-1">
           <div className="animate-float" style={{ animationDelay: '0.6s' }}>
-            <div className="overflow-hidden rounded-2xl border border-disc/45 bg-[#0b101b] shadow-[0_22px_50px_rgba(0,0,0,0.55)] ring-1 ring-white/15">
+            <div className="overflow-hidden rounded-xl sm:rounded-2xl border border-disc/45 bg-[#0b101b] shadow-[0_22px_50px_rgba(0,0,0,0.55)] ring-1 ring-white/15">
               <img
                 src={center.src}
                 alt={center.alt}
@@ -215,9 +215,9 @@ const ServiceLiveArtboard: React.FC<{ serviceId: string }> = ({ serviceId }) => 
         </div>
 
         {/* Right Tilted Artwork */}
-        <div className="hidden sm:block w-32 md:w-36 rotate-6 translate-y-2 transition-all duration-500 group-hover/artboard:rotate-10 group-hover/artboard:translate-x-2">
+        <div className="w-20 sm:w-32 md:w-36 rotate-6 translate-y-2 transition-all duration-500 group-hover/artboard:rotate-10 group-hover/artboard:translate-x-2">
           <div className="animate-float" style={{ animationDelay: '1.2s' }}>
-            <div className="overflow-hidden rounded-xl border border-white/15 bg-[#0e121d] shadow-2xl ring-1 ring-black/20">
+            <div className="overflow-hidden rounded-lg sm:rounded-xl border border-white/15 bg-[#0e121d] shadow-2xl ring-1 ring-black/20">
               <img
                 src={right.src}
                 alt={right.alt}

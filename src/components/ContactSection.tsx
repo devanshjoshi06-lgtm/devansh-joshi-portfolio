@@ -335,7 +335,7 @@ export const ContactSection: React.FC = () => {
           </div>
 
           {/* Right Column: Streamlined Quick Project Brief */}
-          <div className="rounded-3xl border border-line/80 bg-page/90 p-7 sm:p-9 shadow-2xl lg:col-span-6 backdrop-blur-xl">
+          <div className="rounded-3xl border border-line/80 bg-page/90 p-5 sm:p-9 shadow-2xl lg:col-span-6 backdrop-blur-xl">
             {submitted ? (
               <div className="flex h-full min-h-[340px] flex-col items-center justify-center text-center space-y-4">
                 <div className="flex size-16 items-center justify-center rounded-full bg-emerald-500/15 text-emerald-500">

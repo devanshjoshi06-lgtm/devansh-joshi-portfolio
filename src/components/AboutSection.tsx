@@ -45,7 +45,7 @@ export const AboutSection: React.FC = () => {
               </div>
             </div>
 
-            <div className="flex items-center gap-4 font-mono text-xs text-mute">
+            <div className="flex flex-wrap items-center gap-3 sm:gap-4 font-mono text-xs text-mute">
               <label className="flex items-center gap-2">
                 <span>Weight</span>
                 <input
@@ -100,14 +100,14 @@ export const AboutSection: React.FC = () => {
             />
           </div>
 
-          <div className="flex items-center justify-between font-mono text-[11px] text-mute pt-1">
+          <div className="flex flex-wrap items-center justify-between gap-2 font-mono text-[10.5px] sm:text-[11px] text-mute pt-1">
             <span>RALEWAY DISPLAY · A–Z / 0–9</span>
             <span className="text-disc font-bold">WEIGHT {fontWeight} · TRACK {letterSpacing}PX</span>
           </div>
         </div>
 
         {/* Top Right: Authentic Colorful Adobe & Corel Software Dock */}
-        <div className="lg:col-span-5 rounded-3xl border border-line/80 bg-field/75 p-7 sm:p-8 backdrop-blur-xl shadow-lg flex flex-col justify-between">
+        <div className="lg:col-span-5 rounded-3xl border border-line/80 bg-field/75 p-5 sm:p-8 backdrop-blur-xl shadow-lg flex flex-col justify-between">
           <div className="flex items-center justify-between mb-5">
             <div className="flex items-center gap-2 font-mono text-xs font-bold uppercase tracking-wider text-mute">
               <Wrench className="size-4 text-disc" />
@@ -140,7 +140,7 @@ export const AboutSection: React.FC = () => {
       {/* BENTO ROW 2: Designer Spotlight / Turning Raw Ideas (7 cols) + Creative Fuel & Interests (5 cols) */}
       <div className="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-12">
         {/* Bottom Left: Crisp Designer Spotlight Card */}
-        <div className="lg:col-span-7 flex flex-col justify-center rounded-3xl border border-line/80 bg-field/75 p-7 sm:p-9 backdrop-blur-xl shadow-lg">
+        <div className="lg:col-span-7 flex flex-col justify-center overflow-hidden rounded-3xl border border-line/80 bg-field/75 p-6 sm:p-9 backdrop-blur-xl shadow-lg">
           <div>
             <div className="flex flex-wrap items-center gap-2.5">
               <span className="inline-flex items-center gap-1.5 rounded-full bg-disc/15 border border-disc/30 px-3.5 py-1 font-mono text-xs font-bold text-disc">
@@ -149,7 +149,7 @@ export const AboutSection: React.FC = () => {
               </span>
             </div>
 
-            <h3 className="mt-5 font-display text-3xl sm:text-[2.5rem] lg:text-[2.95rem] font-black tracking-tight text-ink leading-[1.2] origin-left [transform:scaleX(1.09)_scaleY(1.12)] pr-10">
+            <h3 className="mt-5 font-display text-2xl sm:text-[2.5rem] lg:text-[2.95rem] font-black tracking-tight text-ink leading-[1.2] origin-left [transform:scaleX(1.04)_scaleY(1.08)] sm:[transform:scaleX(1.09)_scaleY(1.12)] pr-4 sm:pr-10">
               Turning raw ideas into <span className="text-disc">clean, unforgettable</span> brand visuals.
             </h3>
 

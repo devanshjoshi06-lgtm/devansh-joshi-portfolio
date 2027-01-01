@@ -25,7 +25,9 @@ export const ExperienceSection: React.FC = () => {
         {experience.map((item, idx) => (
           <div
             key={idx}
-            className={`group relative flex flex-col justify-between overflow-hidden rounded-3xl border p-7 sm:p-8 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl ${
+            data-reveal="pop"
+            style={{ transitionDelay: `${(idx % 3) * 80}ms` }}
+            className={`group relative flex flex-col justify-between overflow-hidden rounded-3xl border p-6 sm:p-8 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl active:scale-[0.985] ${
               item.active
                 ? 'border-disc/70 bg-gradient-to-br from-disc/10 via-field/90 to-field/80 shadow-lg'
                 : 'border-line/80 bg-field/70 hover:border-ink/30'
@@ -58,7 +60,7 @@ export const ExperienceSection: React.FC = () => {
                 <span className="font-mono text-xs font-semibold uppercase tracking-wider text-mute">
                   {item.role}
                 </span>
-                <h3 className="mt-1 font-display text-2xl sm:text-[2rem] lg:text-[2.2rem] font-black tracking-tight text-ink group-hover:text-disc transition-colors origin-left [transform:scaleX(1.10)_scaleY(1.12)] pr-8">
+                <h3 className="mt-1 font-display text-xl sm:text-[2rem] lg:text-[2.2rem] font-black tracking-tight text-ink group-hover:text-disc transition-colors origin-left [transform:scaleX(1.04)_scaleY(1.08)] sm:[transform:scaleX(1.10)_scaleY(1.12)] pr-4 sm:pr-8">
                   {item.company}
                 </h3>
               </div>

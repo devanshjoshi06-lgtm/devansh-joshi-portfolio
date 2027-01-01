@@ -189,11 +189,11 @@ export const HeroAvatar: React.FC<HeroAvatarProps> = ({ cursorRef }) => {
 
         {/* Playful Floating Hint (Fades after first pull/tap) */}
         {!hasInteracted && (
-          <div className="pointer-events-none absolute top-4 right-2 z-30 hidden rotate-6 font-serif text-[clamp(15px,1.4vw,20px)] italic text-ink/80 transition-opacity duration-300 sm:block md:-right-6">
+          <div className="pointer-events-none absolute top-1 -right-2 sm:top-4 sm:right-2 md:-right-6 z-30 rotate-6 font-serif text-[13px] sm:text-[clamp(15px,1.4vw,20px)] italic text-ink/80 transition-opacity duration-300">
             <span>pull or drag my face</span>
             <svg
               viewBox="0 0 60 40"
-              className="mt-1 ml-4 h-7 w-10 text-sun"
+              className="mt-0.5 ml-3 sm:mt-1 sm:ml-4 h-5 w-8 sm:h-7 sm:w-10 text-sun"
               fill="none"
               stroke="currentColor"
               strokeWidth="2"
