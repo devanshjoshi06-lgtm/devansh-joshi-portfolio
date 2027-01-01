@@ -169,7 +169,7 @@ export default function App() {
           {/* Central Hero Stage: Top Bold Big Header + Avatar + Watermark */}
           <div className="relative my-auto flex w-full flex-col items-center justify-center pt-3 sm:pt-4 lg:pt-5 pb-1">
             {/* Top Marked Area: Headline + Body Text (Balanced breathing room below floating header bar) */}
-            <div className="relative z-20 w-full text-center px-4 sm:px-6 mt-1 sm:mt-3 lg:mt-4 mb-2 sm:mb-3 select-none max-w-[1400px] mx-auto flex flex-col items-center">
+            <div className="relative z-20 w-full text-center px-4 sm:px-6 mt-2 sm:mt-4 lg:mt-5 mb-2 sm:mb-3 select-none max-w-[1720px] mx-auto flex flex-col items-center">
               {/* Mobile Only: Top Announcement Pill from Left Flank */}
               <div className="lg:hidden mb-2.5">
                 <a
@@ -188,7 +188,7 @@ export default function App() {
               </div>
 
               <h1
-                className="font-black text-[clamp(1.75rem,7.2vw,2.75rem)] md:text-[clamp(2rem,5vw,4.85rem)] tracking-[-0.03em] uppercase whitespace-normal md:whitespace-nowrap text-ink leading-[1.08] md:leading-none transition-colors duration-300 max-w-full text-balance"
+                className="font-black text-[clamp(1.85rem,7.6vw,3rem)] md:text-[clamp(2.2rem,5.55vw,6rem)] tracking-[-0.04em] uppercase whitespace-normal md:whitespace-nowrap text-ink leading-[1.06] md:leading-none mb-2.5 sm:mb-3.5 transition-colors duration-300 max-w-full text-balance md:[transform:scaleX(0.94)_scaleY(1.25)] [transform:scaleY(1.18)] origin-center"
                 style={{ fontFamily: "'Rubik', 'Syne', sans-serif" }}
               >
                 <span>DESIGN THAT </span>
@@ -206,7 +206,7 @@ export default function App() {
                   PURPOSE.
                 </span>
               </h1>
-              <p className="font-sans text-[12.5px] sm:text-[14px] md:text-[clamp(13px,1.5vw,21.5px)] text-mute font-medium tracking-normal whitespace-normal md:whitespace-nowrap mt-0.5 sm:mt-1 max-w-[340px] sm:max-w-md md:max-w-none text-balance">
+              <p className="font-sans text-[12.5px] sm:text-[14px] md:text-[clamp(13px,1.5vw,21.5px)] text-mute font-medium tracking-normal whitespace-normal md:whitespace-nowrap mt-1 sm:mt-1.5 max-w-[340px] sm:max-w-md md:max-w-none text-balance">
                 Crafting intentional brand identities, bespoke typography, and kinetic visual systems that elevate ambitious brands.
               </p>
             </div>
