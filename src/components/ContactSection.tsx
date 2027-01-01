@@ -172,7 +172,7 @@ export const ContactSection: React.FC = () => {
               <span className="text-disc">BOLD.</span>
             </h2>
 
-            <p className="font-sans text-base leading-relaxed text-mute">
+            <p className="!mt-2.5 font-sans text-lg sm:text-xl leading-relaxed text-mute">
               Need crisp brand visuals, social creatives, or print collateral? Reach out directly—I reply within 24 hours.
             </p>
 
