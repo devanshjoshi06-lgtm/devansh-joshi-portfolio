@@ -18,7 +18,7 @@ export const AboutSection: React.FC = () => {
             <User className="size-3.5 text-disc" />
             <span>The Designer</span>
           </div>
-          <h2 className="mt-3 font-display text-3xl sm:text-5xl lg:text-6xl font-black uppercase tracking-tight text-ink leading-[1.05]">
+          <h2 className="mt-3 font-display text-3xl sm:text-5xl lg:text-[4rem] xl:text-[4.5rem] font-black uppercase tracking-[-0.03em] text-ink leading-[1.02]">
             MEET THE <span className="text-stroke-disc">VISUAL</span>{' '}
             <span className="text-disc">THINKER.</span>
           </h2>
@@ -102,7 +102,7 @@ export const AboutSection: React.FC = () => {
           </div>
 
           <div className="flex items-center justify-between font-mono text-[11px] text-mute pt-1">
-            <span>SYNE DISPLAY · A–Z / 0–9</span>
+            <span>RUBIK DISPLAY · A–Z / 0–9</span>
             <span className="text-disc font-bold">WEIGHT {fontWeight} · TRACK {letterSpacing}PX</span>
           </div>
         </div>

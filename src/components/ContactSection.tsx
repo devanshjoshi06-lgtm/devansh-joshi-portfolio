@@ -167,8 +167,9 @@ export const ContactSection: React.FC = () => {
               <span>Let’s Collaborate</span>
             </span>
 
-            <h2 className="font-creative text-3xl sm:text-4xl lg:text-[2.5rem] xl:text-[2.85rem] font-extrabold uppercase tracking-[-0.03em] text-ink leading-[1.06]">
-              LET’S BUILD SOMETHING <span className="text-disc">BOLD.</span>
+            <h2 className="font-display text-4xl sm:text-5xl lg:text-[3.5rem] xl:text-[4.25rem] font-black uppercase tracking-[-0.03em] text-ink leading-[1.02]">
+              LET’S <span className="text-stroke-disc">BUILD</span> SOMETHING{' '}
+              <span className="text-disc">BOLD.</span>
             </h2>
 
             <p className="font-sans text-base leading-relaxed text-mute">

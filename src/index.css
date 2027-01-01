@@ -35,7 +35,7 @@
 }
 
 @theme {
-  --font-display: 'Syne', 'Satoshi', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Rubik', 'Syne', ui-sans-serif, system-ui, sans-serif;
   --font-creative: 'Syne', 'Satoshi', ui-sans-serif, system-ui, sans-serif;
   --font-sans: 'Syne', 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
   --font-serif: 'Instrument Serif', Georgia, serif;
@@ -214,7 +214,7 @@ body {
 }
 
 .text-stroke-disc {
-  -webkit-text-stroke: 1.5px var(--disc);
+  -webkit-text-stroke: clamp(1.6px, 0.22vw, 2.2px) var(--disc);
   color: transparent;
 }
 
