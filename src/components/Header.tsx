@@ -82,7 +82,7 @@ export const Header: React.FC<HeaderProps> = ({ dark, onToggleTheme }) => {
               className="h-7 sm:h-9 w-auto object-contain transition-transform duration-200 group-hover:scale-105"
             />
             <span
-              className="font-bold text-[14px] sm:text-[16px] tracking-tight text-ink"
+              className="font-bold text-[18px] sm:text-[22px] tracking-tight text-ink whitespace-nowrap"
               style={{ fontFamily: "'Satoshi', ui-sans-serif, system-ui, sans-serif" }}
             >
               {person.name}
