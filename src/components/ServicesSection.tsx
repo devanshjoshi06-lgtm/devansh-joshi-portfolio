@@ -164,9 +164,9 @@ const ARTBOARD_SHOWCASES: Record<
     caption: 'CUTOUTS · PRODUCT COMPOSITES · VECTOR REDRAWS',
     glow: 'bg-emerald-500/20',
     cards: [
-      { src: '/work/bombay-coffee/thumb/iconic-espresso.png', alt: 'Bombay Coffee Co. — Product Cutout' },
+      { src: '/work/big-media/social-post-1/2.jpg', alt: 'B.I.G Media — Power Creator Portrait Retouch' },
       { src: '/work/bombay-coffee/moodboard/5.jpg', alt: 'Bombay Coffee Co. — 3D Jar Composite', aspect: 'aspect-[16/10]' },
-      { src: '/work/hgg/social-post-1/1.jpg', alt: 'HGG — Study in India Duotone Retouch' },
+      { src: '/work/big-media/social-post-2/2.jpg', alt: 'B.I.G Media — Creator Spotlight Composite' },
     ],
   },
 };
