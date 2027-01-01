@@ -81,7 +81,10 @@ export const Header: React.FC<HeaderProps> = ({ dark, onToggleTheme }) => {
               alt="Devansh Joshi Logo"
               className="h-7 sm:h-9 w-auto object-contain transition-transform duration-200 group-hover:scale-105"
             />
-            <span className="font-creative font-extrabold text-[15px] sm:text-[17px] tracking-tight text-ink">
+            <span
+              className="font-bold text-[14px] sm:text-[16px] tracking-tight text-ink"
+              style={{ fontFamily: "'Satoshi', ui-sans-serif, system-ui, sans-serif" }}
+            >
               {person.name}
             </span>
           </a>
