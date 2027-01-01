@@ -206,7 +206,7 @@ export default function App() {
                   PURPOSE.
                 </span>
               </h1>
-              <p className="font-sans text-[12.5px] sm:text-[14px] md:text-[clamp(13px,1.625vw,23.4px)] text-mute font-medium tracking-normal whitespace-normal md:whitespace-nowrap mt-2.5 sm:mt-3.5 max-w-[340px] sm:max-w-md md:max-w-none text-balance">
+              <p className="font-sans text-[12.5px] sm:text-[14px] md:text-[clamp(13px,1.5vw,21.5px)] text-mute font-medium tracking-normal whitespace-normal md:whitespace-nowrap mt-0.5 sm:mt-1 max-w-[340px] sm:max-w-md md:max-w-none text-balance">
                 Crafting intentional brand identities, bespoke typography, and kinetic visual systems that elevate ambitious brands.
               </p>
             </div>
