@@ -187,7 +187,10 @@ export default function App() {
                 </a>
               </div>
 
-              <h1 className="font-display font-extrabold text-[clamp(1.45rem,5.8vw,2.2rem)] md:text-[clamp(1.45rem,3.1vw,2.9rem)] tracking-[-0.04em] uppercase whitespace-normal md:whitespace-nowrap text-ink leading-[1.08] md:leading-none transition-colors duration-300 max-w-full text-balance">
+              <h1
+                className="font-black text-[clamp(1.6rem,6.4vw,2.45rem)] md:text-[clamp(1.85rem,4.1vw,3.9rem)] tracking-[-0.03em] uppercase whitespace-normal md:whitespace-nowrap text-ink leading-[1.08] md:leading-none transition-colors duration-300 max-w-full text-balance"
+                style={{ fontFamily: "'Rubik', 'Syne', sans-serif" }}
+              >
                 <span>DESIGN THAT </span>
                 <span
                   className="transition-all duration-300 inline-block px-0.5"
