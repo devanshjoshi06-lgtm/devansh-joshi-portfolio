@@ -167,7 +167,7 @@ export const ContactSection: React.FC = () => {
               <span>Let’s Collaborate</span>
             </span>
 
-            <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl font-black uppercase tracking-tight text-ink leading-[1.03]">
+            <h2 className="font-creative text-4xl sm:text-5xl lg:text-[3.5rem] font-extrabold uppercase tracking-[-0.03em] text-ink leading-[1.02]">
               LET’S BUILD SOMETHING <span className="text-disc">BOLD.</span>
             </h2>
 
@@ -338,7 +338,7 @@ export const ContactSection: React.FC = () => {
                 <div className="flex size-16 items-center justify-center rounded-full bg-emerald-500/15 text-emerald-500">
                   <CheckCircle2 className="size-9" />
                 </div>
-                <h3 className="font-display text-2xl sm:text-3xl font-black text-ink">
+                <h3 className="font-creative text-2xl sm:text-3xl font-extrabold text-ink">
                   Inquiry Sent!
                 </h3>
                 <p className="max-w-md font-sans text-sm sm:text-base text-mute leading-relaxed">
@@ -369,7 +369,7 @@ export const ContactSection: React.FC = () => {
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="space-y-5">
-                <h3 className="font-display text-2xl font-black tracking-tight text-ink">
+                <h3 className="font-creative text-2xl font-extrabold tracking-tight text-ink">
                   Start a Conversation
                 </h3>
 
@@ -458,7 +458,7 @@ export const ContactSection: React.FC = () => {
         </div>
 
         {/* Clean Centered Footer Colophon */}
-        <div className="mt-14 flex items-center justify-center border-t border-line/60 pt-7 text-center text-xs text-mute font-mono">
+        <div className="mt-14 flex items-center justify-center border-t border-line/60 pt-7 text-center text-xs text-mute font-creative font-semibold tracking-wide">
           <div className="flex items-center justify-center gap-2">
             <span className="size-2 rounded-full bg-disc" />
             <span>© {Math.max(2027, new Date().getFullYear())} Devansh Joshi · Graphic Designer, Mumbai</span>

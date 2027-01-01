@@ -81,7 +81,7 @@ export const Header: React.FC<HeaderProps> = ({ dark, onToggleTheme }) => {
               alt="Devansh Joshi Logo"
               className="h-7 sm:h-9 w-auto object-contain transition-transform duration-200 group-hover:scale-105"
             />
-            <span className="font-display font-bold text-[14px] sm:text-[16px] tracking-tight text-ink">
+            <span className="font-creative font-extrabold text-[15px] sm:text-[17px] tracking-tight text-ink">
               {person.name}
             </span>
           </a>
@@ -129,7 +129,7 @@ export const Header: React.FC<HeaderProps> = ({ dark, onToggleTheme }) => {
               key={item.href}
               href={item.href}
               onMouseEnter={handleMouseEnter}
-              className="relative z-10 rounded-full px-3.5 sm:px-4 py-1.5 font-mono text-[11.5px] lg:text-[12.5px] font-bold tracking-widest text-mute uppercase transition-all duration-200 hover:text-ink active:scale-95 shrink-0"
+              className="relative z-10 rounded-full px-3.5 sm:px-4 py-1.5 font-creative text-[12px] lg:text-[13px] font-bold tracking-[0.12em] text-mute uppercase transition-all duration-200 hover:text-ink active:scale-95 shrink-0"
             >
               {item.label}
             </a>
@@ -186,7 +186,7 @@ export const Header: React.FC<HeaderProps> = ({ dark, onToggleTheme }) => {
                 key={item.href}
                 href={item.href}
                 onClick={() => setMobileMenuOpen(false)}
-                className="flex items-center justify-between rounded-xl px-4 py-2.5 font-mono text-[12.5px] font-bold tracking-widest text-ink uppercase transition-colors hover:bg-white/[0.08] active:bg-white/[0.12]"
+                className="flex items-center justify-between rounded-xl px-4 py-2.5 font-creative text-[13px] font-bold tracking-[0.12em] text-ink uppercase transition-colors hover:bg-white/[0.08] active:bg-white/[0.12]"
               >
                 <span>{item.label}</span>
                 <span className="text-disc text-xs">→</span>

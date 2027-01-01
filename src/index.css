@@ -36,6 +36,7 @@
 
 @theme {
   --font-display: 'Satoshi', 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+  --font-creative: 'Syne', 'Satoshi', ui-sans-serif, system-ui, sans-serif;
   --font-sans: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
   --font-serif: 'Instrument Serif', Georgia, serif;
   --font-wide: 'Unbounded', 'Satoshi', sans-serif;
