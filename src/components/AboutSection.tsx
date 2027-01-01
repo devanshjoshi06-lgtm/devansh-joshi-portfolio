@@ -102,7 +102,7 @@ export const AboutSection: React.FC = () => {
           </div>
 
           <div className="flex items-center justify-between font-mono text-[11px] text-mute pt-1">
-            <span>SYNE DISPLAY · A–Z / 0–9</span>
+            <span>RALEWAY DISPLAY · A–Z / 0–9</span>
             <span className="text-disc font-bold">WEIGHT {fontWeight} · TRACK {letterSpacing}PX</span>
           </div>
         </div>
