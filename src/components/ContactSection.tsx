@@ -167,14 +167,16 @@ export const ContactSection: React.FC = () => {
               <span>Let’s Collaborate</span>
             </span>
 
-            <h2 className="font-headline text-4xl sm:text-5xl lg:text-[4rem] xl:text-[4.75rem] font-black uppercase tracking-[-0.03em] text-ink leading-[0.98]">
-              LET’S <span className="text-stroke-disc">BUILD</span> SOMETHING{' '}
-              <span className="text-disc">BOLD.</span>
-            </h2>
+            <div>
+              <h2 className="font-headline text-4xl sm:text-5xl lg:text-[4rem] xl:text-[4.75rem] font-black uppercase tracking-[-0.03em] text-ink leading-[0.98]">
+                LET’S <span className="text-stroke-disc">BUILD</span> SOMETHING{' '}
+                <span className="text-disc">BOLD.</span>
+              </h2>
 
-            <p className="!-mt-2.5 lg:!-mt-3.5 font-sans text-lg sm:text-xl leading-relaxed text-mute">
-              Need crisp brand visuals, social creatives, or print collateral? Reach out directly—I reply within 24 hours.
-            </p>
+              <p className="mt-0 sm:-mt-1.5 lg:-mt-2 font-sans text-lg sm:text-xl xl:text-[1.375rem] leading-snug text-mute">
+                Need crisp brand visuals, social creatives, or print collateral? Reach out directly—I reply within 24 hours.
+              </p>
+            </div>
 
             {/* Email & Phone Copy Cards */}
             <div className="space-y-3 pt-1">
