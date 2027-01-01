@@ -15,7 +15,7 @@ export const ServicesSection: React.FC = () => {
             <Sparkles className="size-3.5 text-disc" />
             <span>Capabilities</span>
           </div>
-          <h2 className="mt-3 font-display text-3xl sm:text-5xl lg:text-6xl font-extrabold uppercase tracking-tight text-ink leading-[1.05]">
+          <h2 className="mt-3 font-headline text-3xl sm:text-5xl lg:text-[4rem] xl:text-[4.5rem] font-black uppercase tracking-[-0.03em] text-ink leading-[1.02]">
             DESIGN BUILT FOR <span className="text-stroke-disc">CLARITY</span> &amp;{' '}
             <span className="text-disc">IMPACT.</span>
           </h2>

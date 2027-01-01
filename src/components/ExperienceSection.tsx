@@ -12,7 +12,7 @@ export const ExperienceSection: React.FC = () => {
             <Briefcase className="size-3.5 text-disc" />
             <span>Experience &amp; Education</span>
           </div>
-          <h2 className="mt-3 font-display text-3xl sm:text-5xl lg:text-6xl font-extrabold uppercase tracking-tight text-ink leading-[1.05]">
+          <h2 className="mt-3 font-headline text-3xl sm:text-5xl lg:text-[4rem] xl:text-[4.5rem] font-black uppercase tracking-[-0.03em] text-ink leading-[1.02]">
             WHERE I’VE <span className="text-stroke-disc">SHAPED</span>{' '}
             <span className="text-disc">BRANDS.</span>
           </h2>
