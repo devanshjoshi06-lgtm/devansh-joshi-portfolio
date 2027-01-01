@@ -60,7 +60,7 @@ export const ExperienceSection: React.FC = () => {
                 <span className="font-mono text-xs font-semibold uppercase tracking-wider text-mute">
                   {item.role}
                 </span>
-                <h3 className="mt-1 font-display text-2xl sm:text-[1.85rem] lg:text-[2rem] font-black tracking-tight text-ink group-hover:text-disc transition-colors origin-left [transform:scaleX(1.05)_scaleY(1.12)] pr-4">
+                <h3 className="mt-1 font-display text-2xl sm:text-[2rem] lg:text-[2.2rem] font-black tracking-tight text-ink group-hover:text-disc transition-colors origin-left [transform:scaleX(1.10)_scaleY(1.12)] pr-8">
                   {item.company}
                 </h3>
               </div>

@@ -92,10 +92,10 @@ export const AboutSection: React.FC = () => {
               value={testText}
               onChange={(e) => setTestText(e.target.value)}
               style={{
-                fontSize: 'clamp(1.6rem, 3.25vw, 2.9rem)',
+                fontSize: 'clamp(1.75rem, 3.6vw, 3.25rem)',
                 fontWeight,
                 letterSpacing: `${letterSpacing}px`,
-                transform: 'scaleX(1.06) scaleY(1.14)',
+                transform: 'scaleX(1.11) scaleY(1.14)',
               }}
               className="w-full bg-transparent text-center font-display uppercase text-ink outline-none placeholder:text-mute/40"
               placeholder="TYPE YOUR BRAND..."
@@ -151,7 +151,7 @@ export const AboutSection: React.FC = () => {
               </span>
             </div>
 
-            <h3 className="mt-5 font-display text-3xl sm:text-4xl lg:text-[2.65rem] font-black tracking-tight text-ink leading-[1.2] origin-left [transform:scaleX(1.04)_scaleY(1.12)] pr-6">
+            <h3 className="mt-5 font-display text-3xl sm:text-[2.5rem] lg:text-[2.95rem] font-black tracking-tight text-ink leading-[1.2] origin-left [transform:scaleX(1.09)_scaleY(1.12)] pr-10">
               Turning raw ideas into <span className="text-disc">clean, unforgettable</span> brand visuals.
             </h3>
 
