@@ -188,7 +188,7 @@ export default function App() {
               </div>
 
               <h1
-                className="font-black text-[clamp(1.85rem,7.6vw,3rem)] md:text-[clamp(2.2rem,5.4vw,6.2rem)] tracking-[-0.04em] uppercase whitespace-normal md:whitespace-nowrap md:w-fit text-ink leading-[1.06] md:leading-none mb-2.5 sm:mb-3.5 transition-colors duration-300 text-balance md:[transform:scaleX(0.92)_scaleY(1.28)] [transform:scaleY(1.18)] origin-center"
+                className="font-black text-[clamp(1.85rem,7.6vw,3rem)] md:text-[clamp(2.2rem,5.4vw,6.2rem)] tracking-[-0.04em] uppercase whitespace-normal md:whitespace-nowrap md:w-fit text-ink leading-[1.06] md:leading-none mb-0 transition-colors duration-300 text-balance md:[transform:scaleX(0.92)_scaleY(1.28)] [transform:scaleY(1.18)] origin-center"
                 style={{ fontFamily: "'Rubik', 'Syne', sans-serif" }}
               >
                 <span>DESIGN THAT </span>
@@ -206,7 +206,7 @@ export default function App() {
                   PURPOSE.
                 </span>
               </h1>
-              <p className="font-sans text-[12.5px] sm:text-[14px] md:text-[clamp(13px,1.5vw,21.5px)] text-mute font-medium tracking-normal whitespace-normal md:whitespace-nowrap mt-1 sm:mt-1.5 max-w-[340px] sm:max-w-md md:max-w-none text-balance">
+              <p className="font-sans text-[13.5px] sm:text-[15px] md:text-[clamp(14px,1.62vw,24px)] text-mute font-medium tracking-normal whitespace-normal md:whitespace-nowrap mt-0.5 md:-mt-0.5 max-w-[350px] sm:max-w-md md:max-w-none text-balance">
                 Crafting intentional brand identities, bespoke typography, and kinetic visual systems that elevate ambitious brands.
               </p>
             </div>
