@@ -161,13 +161,13 @@ export const ContactSection: React.FC = () => {
       <div className="mx-auto max-w-[1720px]">
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 items-start">
           {/* Left Column: Highlighted Headline + Clean Contact Tiles */}
-          <div className="space-y-6 lg:col-span-5">
+          <div className="space-y-6 lg:col-span-6">
             <span className="inline-flex items-center gap-2 rounded-full border border-line/80 bg-field/80 px-3.5 py-1 font-mono text-xs font-semibold tracking-wider text-mute uppercase backdrop-blur-md">
               <Mail className="size-3.5 text-disc" />
               <span>Let’s Collaborate</span>
             </span>
 
-            <h2 className="font-headline text-4xl sm:text-5xl lg:text-[3.5rem] xl:text-[4.25rem] font-black uppercase tracking-[-0.03em] text-ink leading-[1.02]">
+            <h2 className="font-headline text-4xl sm:text-5xl lg:text-[4rem] xl:text-[4.75rem] font-black uppercase tracking-[-0.03em] text-ink leading-[0.98]">
               LET’S <span className="text-stroke-disc">BUILD</span> SOMETHING{' '}
               <span className="text-disc">BOLD.</span>
             </h2>
@@ -333,7 +333,7 @@ export const ContactSection: React.FC = () => {
           </div>
 
           {/* Right Column: Streamlined Quick Project Brief */}
-          <div className="rounded-3xl border border-line/80 bg-page/90 p-7 sm:p-9 shadow-2xl lg:col-span-7 backdrop-blur-xl">
+          <div className="rounded-3xl border border-line/80 bg-page/90 p-7 sm:p-9 shadow-2xl lg:col-span-6 backdrop-blur-xl">
             {submitted ? (
               <div className="flex h-full min-h-[340px] flex-col items-center justify-center text-center space-y-4">
                 <div className="flex size-16 items-center justify-center rounded-full bg-emerald-500/15 text-emerald-500">

@@ -12,7 +12,7 @@ export const TestimonialsSection: React.FC = () => {
             <MessageSquareQuote className="size-3.5 text-disc" />
             <span>Client Feedback</span>
           </div>
-          <h2 className="mt-3 font-headline text-3xl sm:text-5xl lg:text-[4rem] xl:text-[4.5rem] font-black uppercase tracking-[-0.03em] text-ink leading-[1.02]">
+          <h2 className="mt-3 font-headline text-4xl sm:text-6xl lg:text-[4.75rem] xl:text-[5.5rem] font-black uppercase tracking-[-0.03em] text-ink leading-[0.98]">
             TRUSTED BY <span className="text-stroke-disc">TEAMS</span> &amp;{' '}
             <span className="text-disc">BRANDS.</span>
           </h2>
