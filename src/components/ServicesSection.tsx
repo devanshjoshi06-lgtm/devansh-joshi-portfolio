@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { services } from '../content';
-import { Sparkles, ArrowUpRight, CheckCircle2, Box, Activity, Layers } from 'lucide-react';
+import { Sparkles, ArrowUpRight, CheckCircle2, Layers } from 'lucide-react';
 
 export const ServicesSection: React.FC = () => {
   const [activeServiceId, setActiveServiceId] = useState<string>(services[0].id);
@@ -124,92 +124,116 @@ export const ServicesSection: React.FC = () => {
   );
 };
 
-// --- VISUAL STUDIO ARTBOARDS ---
-const ServiceLiveArtboard: React.FC<{ serviceId: string }> = ({ serviceId }) => {
-  switch (serviceId) {
-    case 'brand-identity':
-      return (
-        <div className="relative size-full flex flex-col items-center justify-center text-center">
-          <div className="absolute inset-x-8 top-1/2 -translate-y-1/2 h-px bg-disc/25 border-dashed" />
-          <div className="absolute inset-y-8 left-1/2 -translate-x-1/2 w-px bg-disc/25 border-dashed" />
-          <div className="relative z-10 flex items-center gap-6 sm:gap-8">
-            <div className="size-16 rounded-2xl bg-disc flex items-center justify-center shadow-xl animate-pulse-glow">
-              <span className="font-display font-black text-white text-2xl">DJ</span>
-            </div>
-            <div className="size-12 rounded-xl border-2 border-disc bg-page flex items-center justify-center">
-              <span className="font-display font-bold text-disc text-base">DJ</span>
-            </div>
-            <div className="size-9 rounded-lg bg-page border border-line flex items-center justify-center">
-              <span className="font-mono font-bold text-xs text-ink">1:1</span>
-            </div>
-          </div>
-          <div className="mt-6 flex items-center gap-2.5">
-            <span className="size-5 rounded-md bg-[#4f75ff]" />
-            <span className="size-5 rounded-md bg-[#00f0ff]" />
-            <span className="size-5 rounded-md bg-[#f2b31b]" />
-            <span className="size-5 rounded-md bg-[#eef0f5]" />
-          </div>
-          <span className="mt-2.5 font-mono text-xs text-mute uppercase tracking-widest">
-            SOCIAL POSTS · EMAILERS · PPT DECKS
-          </span>
-        </div>
-      );
-
-    case 'packaging':
-      return (
-        <div className="relative size-full flex flex-col items-center justify-center">
-          <div className="relative size-40 border-2 border-dashed border-[#f2b31b]/60 rounded-2xl flex items-center justify-center p-4 overflow-hidden bg-black/50 shadow-xl">
-            <div className="absolute inset-0 bg-gradient-to-r from-transparent via-[#f2b31b]/25 to-transparent animate-foil-shimmer" />
-            <div className="text-center relative z-10">
-              <Box className="size-11 text-[#f2b31b] mx-auto animate-float-slow" />
-              <span className="mt-2 block font-serif italic text-sm font-bold text-[#f2b31b]">
-                Print Ready CMYK
-              </span>
-              <span className="font-mono text-[10px] text-white/75 uppercase">
-                300 DPI + BLEEDS
-              </span>
-            </div>
-          </div>
-          <span className="mt-3 font-mono text-xs text-mute uppercase tracking-widest">
-            BROCHURES · FLYERS · VISITING CARDS
-          </span>
-        </div>
-      );
-
-    case 'typography':
-      return (
-        <div className="relative size-full flex flex-col items-center justify-center">
-          <div className="absolute inset-x-6 top-8 border-b border-disc/40 font-mono text-[9px] text-disc text-right">CAP-HEIGHT</div>
-          <div className="absolute inset-x-6 top-24 border-b border-sun/40 font-mono text-[9px] text-sun text-right">X-HEIGHT</div>
-          <div className="absolute inset-x-6 bottom-12 border-b border-emerald-500/40 font-mono text-[9px] text-emerald-500 text-right">BASELINE</div>
-          <div className="relative z-10 text-center">
-            <span className="font-display text-6xl sm:text-7xl font-black text-ink tracking-tight">
-              Aa &amp; <span className="text-disc">Q</span>
-            </span>
-            <div className="mt-2 font-mono text-xs text-mute">
-              EVENT POSTERS · CERTIFICATES · PDF LAYOUTS
-            </div>
-          </div>
-        </div>
-      );
-
-    case 'retouch':
-      return (
-        <div className="relative size-full flex flex-col items-center justify-center">
-          <div className="relative size-36 flex items-center justify-center">
-            <div className="absolute inset-0 rounded-full border border-disc/40 animate-spin-slow" />
-            <div className="absolute inset-3 rounded-full border border-cyan-400/50 border-dashed animate-spin-slow [animation-direction:reverse]" />
-            <div className="size-16 rounded-full bg-gradient-to-tr from-disc to-cyan-400 shadow-2xl flex items-center justify-center animate-pulse-glow">
-              <Activity className="size-7 text-white" />
-            </div>
-          </div>
-          <span className="mt-3 font-mono text-xs text-mute uppercase tracking-widest">
-            CUTOUTS · TEXT REMOVAL · VECTOR REDRAWS
-          </span>
-        </div>
-      );
-
-    default:
-      return null;
+// --- VISUAL STUDIO ARTBOARDS WITH REAL PORTFOLIO WORK ---
+const ARTBOARD_SHOWCASES: Record<
+  string,
+  {
+    caption: string;
+    glow: string;
+    cards: { src: string; alt: string; aspect?: string }[];
   }
+> = {
+  'brand-identity': {
+    caption: 'SOCIAL POSTS · EMAILERS · PPT DECKS',
+    glow: 'bg-disc/20',
+    cards: [
+      { src: '/work/big-media/social-post-1/1.jpg', alt: 'B.I.G Media — Power Creator Awards' },
+      { src: '/work/harjai-ai/social-post-1/1.jpg', alt: 'Harjai.AI — Meet Stella' },
+      { src: '/work/harjai-technologies/mail-creative-1/1.jpg', alt: 'Harjai Technologies — MRM Mailer' },
+    ],
+  },
+  packaging: {
+    caption: 'BROCHURES · FLYERS · VISITING CARDS',
+    glow: 'bg-[#f2b31b]/20',
+    cards: [
+      { src: '/work/harjai-technologies/brochure-1/1.jpg', alt: 'Harjai Capabilities Brochure', aspect: 'aspect-[3/4]' },
+      { src: '/work/bombay-coffee/moodboard/10.jpg', alt: 'Bombay Coffee Co. — Visiting Card & Packaging', aspect: 'aspect-[16/10]' },
+      { src: '/work/harjai-technologies/brochure-2/1.jpg', alt: 'Harjai IT Staffing Brochure', aspect: 'aspect-[3/4]' },
+    ],
+  },
+  typography: {
+    caption: 'EVENT POSTERS · BOOTH WALLS · CERTIFICATES',
+    glow: 'bg-cyan-500/20',
+    cards: [
+      { src: '/work/harjai-technologies/social-post-6/1.jpg', alt: 'SHRM Tech 2026 Exhibitor Poster' },
+      { src: '/work/harjai-ai/wall-design-1/1.jpg', alt: 'Harjai.AI — Expo Booth Backdrop' },
+      { src: '/work/harjai-talent/wall-design-1/1.jpg', alt: 'Harjai Talent — Building Teams Wall' },
+    ],
+  },
+  retouch: {
+    caption: 'CUTOUTS · PRODUCT COMPOSITES · VECTOR REDRAWS',
+    glow: 'bg-emerald-500/20',
+    cards: [
+      { src: '/work/bombay-coffee/thumb/iconic-espresso.png', alt: 'Bombay Coffee Co. — Product Cutout' },
+      { src: '/work/bombay-coffee/moodboard/5.jpg', alt: 'Bombay Coffee Co. — 3D Jar Composite', aspect: 'aspect-[16/10]' },
+      { src: '/work/hgg/social-post-1/1.jpg', alt: 'HGG — Study in India Duotone Retouch' },
+    ],
+  },
+};
+
+const ServiceLiveArtboard: React.FC<{ serviceId: string }> = ({ serviceId }) => {
+  const showcase = ARTBOARD_SHOWCASES[serviceId] || ARTBOARD_SHOWCASES['brand-identity'];
+  const [left, center, right] = showcase.cards;
+
+  return (
+    <div
+      key={serviceId}
+      className="group/artboard relative size-full flex flex-col items-center justify-between py-2 select-none"
+    >
+      {/* Ambient Studio Glow & Subtle Shimmer */}
+      <div
+        className={`pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 size-56 rounded-full ${showcase.glow} blur-3xl transition-transform duration-700 group-hover/artboard:scale-125`}
+      />
+      <div className="pointer-events-none absolute inset-0 overflow-hidden rounded-xl">
+        <div className="h-full w-24 bg-gradient-to-r from-transparent via-white/10 to-transparent animate-foil-shimmer" />
+      </div>
+
+      {/* Floating 3-Piece Real Work Collage */}
+      <div className="relative z-10 flex w-full items-center justify-center gap-3 sm:gap-5 my-auto px-2">
+        {/* Left Tilted Artwork */}
+        <div className="hidden sm:block w-32 md:w-36 -rotate-6 translate-y-2 transition-all duration-500 group-hover/artboard:-rotate-10 group-hover/artboard:-translate-x-2">
+          <div className="animate-float">
+            <div className="overflow-hidden rounded-xl border border-white/15 bg-[#0e121d] shadow-2xl ring-1 ring-black/20">
+              <img
+                src={left.src}
+                alt={left.alt}
+                className={`w-full ${left.aspect || 'aspect-square'} object-cover`}
+              />
+            </div>
+          </div>
+        </div>
+
+        {/* Center Focal Artwork */}
+        <div className="relative z-20 w-44 sm:w-52 md:w-56 transition-all duration-500 group-hover/artboard:scale-105 group-hover/artboard:-translate-y-1">
+          <div className="animate-float" style={{ animationDelay: '0.6s' }}>
+            <div className="overflow-hidden rounded-2xl border border-disc/45 bg-[#0b101b] shadow-[0_22px_50px_rgba(0,0,0,0.55)] ring-1 ring-white/15">
+              <img
+                src={center.src}
+                alt={center.alt}
+                className={`w-full ${center.aspect || 'aspect-square'} object-cover`}
+              />
+            </div>
+          </div>
+        </div>
+
+        {/* Right Tilted Artwork */}
+        <div className="hidden sm:block w-32 md:w-36 rotate-6 translate-y-2 transition-all duration-500 group-hover/artboard:rotate-10 group-hover/artboard:translate-x-2">
+          <div className="animate-float" style={{ animationDelay: '1.2s' }}>
+            <div className="overflow-hidden rounded-xl border border-white/15 bg-[#0e121d] shadow-2xl ring-1 ring-black/20">
+              <img
+                src={right.src}
+                alt={right.alt}
+                className={`w-full ${right.aspect || 'aspect-square'} object-cover`}
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Discipline Caption */}
+      <span className="relative z-10 mt-3 font-mono text-[11px] font-semibold text-mute uppercase tracking-widest text-center">
+        {showcase.caption}
+      </span>
+    </div>
+  );
 };
