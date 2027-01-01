@@ -223,6 +223,7 @@ export default function App() {
                 <div
                   className="headline inline-block text-[clamp(2.8rem,11.5vw,8.2rem)] leading-none tracking-tight uppercase whitespace-nowrap transition-colors duration-300"
                   style={{
+                    fontFamily: "'Satoshi', ui-sans-serif, system-ui, sans-serif",
                     color: dark ? 'rgba(255, 255, 255, 0.16)' : 'rgba(0, 0, 0, 0.12)',
                   }}
                 >
