@@ -15,7 +15,7 @@ export const ExperienceSection: React.FC = () => {
           WHERE I’VE <span className="text-stroke-disc">SHAPED</span>{' '}
           <span className="text-disc">BRANDS.</span>
         </h2>
-        <p className="mt-0 sm:-mt-1.5 lg:-mt-2 font-sans text-lg sm:text-xl xl:text-[1.375rem] leading-snug text-mute">
+        <p className="mt-0 sm:-mt-1 lg:-mt-1.5 font-sans text-xl sm:text-2xl lg:text-[1.65rem] xl:text-[1.75rem] leading-snug text-mute">
           Agency, corporate, and studio roles delivering brand creatives across Mumbai.
         </p>
       </div>

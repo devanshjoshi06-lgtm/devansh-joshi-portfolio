@@ -21,7 +21,7 @@ export const AboutSection: React.FC = () => {
           MEET THE <span className="text-stroke-disc">VISUAL</span>{' '}
           <span className="text-disc">THINKER.</span>
         </h2>
-        <p className="mt-0 sm:-mt-1.5 lg:-mt-2 font-sans text-lg sm:text-xl xl:text-[1.375rem] leading-snug text-mute">
+        <p className="mt-0 sm:-mt-1 lg:-mt-1.5 font-sans text-xl sm:text-2xl lg:text-[1.65rem] xl:text-[1.75rem] leading-snug text-mute">
           Clear typography, colorful creative tools, and disciplined studio craft based in Mumbai.
         </p>
       </div>
