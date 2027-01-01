@@ -35,11 +35,11 @@
 }
 
 @theme {
-  --font-display: 'Satoshi', 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Syne', 'Satoshi', ui-sans-serif, system-ui, sans-serif;
   --font-creative: 'Syne', 'Satoshi', ui-sans-serif, system-ui, sans-serif;
-  --font-sans: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Syne', 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
   --font-serif: 'Instrument Serif', Georgia, serif;
-  --font-wide: 'Unbounded', 'Satoshi', sans-serif;
+  --font-wide: 'Unbounded', 'Syne', sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, Menlo, monospace;
 }
 

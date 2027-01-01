@@ -92,7 +92,7 @@ export const AboutSection: React.FC = () => {
               value={testText}
               onChange={(e) => setTestText(e.target.value)}
               style={{
-                fontSize: 'clamp(1.85rem, 4.4vw, 4rem)',
+                fontSize: 'clamp(1.4rem, 3vw, 2.65rem)',
                 fontWeight,
                 letterSpacing: `${letterSpacing}px`,
               }}
@@ -102,7 +102,7 @@ export const AboutSection: React.FC = () => {
           </div>
 
           <div className="flex items-center justify-between font-mono text-[11px] text-mute pt-1">
-            <span>SATOSHI DISPLAY · A–Z / 0–9</span>
+            <span>SYNE DISPLAY · A–Z / 0–9</span>
             <span className="text-disc font-bold">WEIGHT {fontWeight} · TRACK {letterSpacing}PX</span>
           </div>
         </div>
