@@ -17,8 +17,9 @@ export const SoftwareLogo: React.FC<SoftwareLogoProps> = ({ code, size = 'sm', t
       return (
         <div
           title={title || 'Adobe Photoshop'}
-          className={`${dims} relative flex items-center justify-center font-display font-black tracking-tight shadow-md transition-transform duration-200 hover:scale-110 select-none`}
+          className={`${dims} relative flex items-center justify-center font-bold tracking-tight shadow-md transition-transform duration-200 hover:scale-110 select-none`}
           style={{
+            fontFamily: "'Satoshi', ui-sans-serif, system-ui, sans-serif",
             backgroundColor: '#001E36',
             color: '#31A8FF',
             border: '1.5px solid rgba(49, 168, 255, 0.55)',
@@ -32,8 +33,9 @@ export const SoftwareLogo: React.FC<SoftwareLogoProps> = ({ code, size = 'sm', t
       return (
         <div
           title={title || 'Adobe Illustrator'}
-          className={`${dims} relative flex items-center justify-center font-display font-black tracking-tight shadow-md transition-transform duration-200 hover:scale-110 select-none`}
+          className={`${dims} relative flex items-center justify-center font-bold tracking-tight shadow-md transition-transform duration-200 hover:scale-110 select-none`}
           style={{
+            fontFamily: "'Satoshi', ui-sans-serif, system-ui, sans-serif",
             backgroundColor: '#330000',
             color: '#FF9A00',
             border: '1.5px solid rgba(255, 154, 0, 0.55)',
@@ -47,8 +49,9 @@ export const SoftwareLogo: React.FC<SoftwareLogoProps> = ({ code, size = 'sm', t
       return (
         <div
           title={title || 'Adobe InDesign'}
-          className={`${dims} relative flex items-center justify-center font-display font-black tracking-tight shadow-md transition-transform duration-200 hover:scale-110 select-none`}
+          className={`${dims} relative flex items-center justify-center font-bold tracking-tight shadow-md transition-transform duration-200 hover:scale-110 select-none`}
           style={{
+            fontFamily: "'Satoshi', ui-sans-serif, system-ui, sans-serif",
             backgroundColor: '#49021F',
             color: '#FF3366',
             border: '1.5px solid rgba(255, 51, 102, 0.55)',
@@ -62,8 +65,9 @@ export const SoftwareLogo: React.FC<SoftwareLogoProps> = ({ code, size = 'sm', t
       return (
         <div
           title={title || 'Adobe Lightroom'}
-          className={`${dims} relative flex items-center justify-center font-display font-black tracking-tight shadow-md transition-transform duration-200 hover:scale-110 select-none`}
+          className={`${dims} relative flex items-center justify-center font-bold tracking-tight shadow-md transition-transform duration-200 hover:scale-110 select-none`}
           style={{
+            fontFamily: "'Satoshi', ui-sans-serif, system-ui, sans-serif",
             backgroundColor: '#001E36',
             color: '#31A8FF',
             border: '1.5px solid rgba(49, 168, 255, 0.55)',
@@ -106,8 +110,9 @@ export const SoftwareLogo: React.FC<SoftwareLogoProps> = ({ code, size = 'sm', t
       return (
         <div
           title={title || 'Microsoft PowerPoint'}
-          className={`${dims} relative flex items-center justify-center font-display font-black tracking-tight shadow-md transition-transform duration-200 hover:scale-110 select-none`}
+          className={`${dims} relative flex items-center justify-center font-bold tracking-tight shadow-md transition-transform duration-200 hover:scale-110 select-none`}
           style={{
+            fontFamily: "'Satoshi', ui-sans-serif, system-ui, sans-serif",
             backgroundColor: '#3B110B',
             color: '#F97316',
             border: '1.5px solid rgba(249, 115, 22, 0.55)',
@@ -120,7 +125,8 @@ export const SoftwareLogo: React.FC<SoftwareLogoProps> = ({ code, size = 'sm', t
     default:
       return (
         <div
-          className={`${dims} relative flex items-center justify-center font-display font-black bg-disc/15 text-disc border border-disc/40`}
+          className={`${dims} relative flex items-center justify-center font-bold bg-disc/15 text-disc border border-disc/40`}
+          style={{ fontFamily: "'Satoshi', ui-sans-serif, system-ui, sans-serif" }}
         >
           {code}
         </div>
